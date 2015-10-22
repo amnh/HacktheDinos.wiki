@@ -1,0 +1,1 @@
+tag and identify photographic images
