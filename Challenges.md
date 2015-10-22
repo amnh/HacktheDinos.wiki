@@ -5,3 +5,5 @@ Challenges listed below; each challenge page contains links to datasets and form
 * [Bone Explorer](https://github.com/amnh/HacktheDinos/wiki/Bone-Explorer)
 
 * [Trees To Data](https://github.com/amnh/HacktheDinos/wiki/Trees-To-Data)
+
+* [Educational Dino Game](https://github.com/amnh/HacktheDinos/wiki/Educational-Dino-Game)
