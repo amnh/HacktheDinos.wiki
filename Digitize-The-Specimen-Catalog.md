@@ -7,6 +7,8 @@ There is currently a large printed out document that comes from a spreadsheet pr
 * what kind of bones are preserved
 * date/year collected
 
+![](https://github.com/amnh/HacktheDinos/blob/master/images/challenges/amnh_paleo.png)
+
 [AMNH Paleontology Search](research.amnh.org/paleontology/search.php)
 
 
