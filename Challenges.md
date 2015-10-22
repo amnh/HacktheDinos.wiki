@@ -9,3 +9,5 @@ Challenges listed below; each challenge page contains links to datasets and form
 * [Educational Dino Game](https://github.com/amnh/HacktheDinos/wiki/Educational-Dino-Game)
 
 * [Digitize The Specimen Catalog](https://github.com/amnh/HacktheDinos/wiki/Digitize-The-Specimen-Catalog)
+
+* [Image Cataloguing](https://github.com/amnh/HacktheDinos/wiki/Image-Cataloging)
