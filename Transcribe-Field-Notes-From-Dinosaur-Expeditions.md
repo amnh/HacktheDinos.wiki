@@ -4,3 +4,7 @@ Transcribe field notes (crowdsourcing / web app)
 * 2 small teams depending on complexity of human interaction
 
 Tag year, geoloc lat / long
+
+Combine data from collections to locate species, specimens
+
+Recreating an expedition - storytelling challenge
