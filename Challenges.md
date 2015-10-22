@@ -1,5 +1,5 @@
 Challenges listed below; each challenge page contains links to datasets and formats or downloads of sample files to work with.
 
-[Transcribe Field Notes From Dinosaur Expeditions](https://github.com/amnh/HacktheDinos/wiki/Transcribe-Field-Notes-From-Dinosaur-Expeditions)
+* [Transcribe Field Notes From Dinosaur Expeditions](https://github.com/amnh/HacktheDinos/wiki/Transcribe-Field-Notes-From-Dinosaur-Expeditions)
 
-[Bone Explorer](https://github.com/amnh/HacktheDinos/wiki/Bone-Explorer)
+* [Bone Explorer](https://github.com/amnh/HacktheDinos/wiki/Bone-Explorer)
