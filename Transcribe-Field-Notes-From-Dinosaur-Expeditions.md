@@ -7,4 +7,4 @@ Tag year, geoloc lat / long
 
 Combine data from collections to locate species, specimens
 
-Recreating an expedition - storytelling challenge
+Recreating and visualizing an expedition - storytelling challenge
