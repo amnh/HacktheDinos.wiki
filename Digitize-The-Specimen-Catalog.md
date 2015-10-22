@@ -9,3 +9,6 @@ There is currently a large printed out document that comes from a spreadsheet pr
 
 [AMNH Paleontology Search](research.amnh.org/paleontology/search.php)
 
+
+
+![](https://github.com/amnh/HacktheDinos/blob/master/images/challenges/specimen_ref.jpg)
