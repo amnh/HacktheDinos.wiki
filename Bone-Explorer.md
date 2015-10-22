@@ -2,8 +2,8 @@
 * be able to download that file
 * additional information
 1. when was scan taken
-2. what was voltage when CT was taken
-3. who scanned it
+1. what was voltage when CT was taken
+1. who scanned it
 	
 CMS for updating
 
