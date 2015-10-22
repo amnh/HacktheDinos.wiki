@@ -11,3 +11,5 @@ Challenges listed below; each challenge page contains links to datasets and form
 * [Digitize The Specimen Catalog](https://github.com/amnh/HacktheDinos/wiki/Digitize-The-Specimen-Catalog)
 
 * [Image Cataloguing](https://github.com/amnh/HacktheDinos/wiki/Image-Cataloging)
+
+* [Build A Brain](https://github.com/amnh/HacktheDinos/wiki/Build-A-Brain)
