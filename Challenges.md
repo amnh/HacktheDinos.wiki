@@ -8,7 +8,7 @@ All challenge pages are listed below; each challenge's page contains links to da
 
 * [Educational Dino Game](https://github.com/amnh/HacktheDinos/wiki/Educational-Dino-Game)
 
-* [Digitize The Dinos](https://github.com/amnh/HacktheDinos/wiki/Digitize-The-Specimen-Catalog): Digitize and Unify the Specimen Catalog
+* [Digitize The Dinos](https://github.com/amnh/HacktheDinos/wiki/Digitize-The-Specimen-Catalog): Digitize and Unify the Specimen Catalog: Automate the Comparing of Values to Reverse Engineer Dinosaur Brains
 
 * [Dino Captcha](https://github.com/amnh/HacktheDinos/wiki/Image-Cataloging): Tag and Identify Photographic Images of Specimens
 
