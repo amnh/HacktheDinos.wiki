@@ -1,12 +1,19 @@
 ###A System to Transcribe Field Notes from Dinosaur Expeditions
 
-Transcribe field notes (crowdsourcing / web app)
+####Background
 
-* Provide example links of excellent crowdsourcing apps
-* 2 small teams depending on complexity of human interaction
+Transcribe field notes (crowdsourcing / web app)
 
 Tag year, geoloc lat / long
 
 Combine data from collections to locate species, specimens
 
-Recreating and visualizing an expedition - storytelling challenge
+####Solutions
+
+* Provide example links of excellent crowdsourcing apps
+* 2-3 teams depending on complexity of user interface / interaction, user experience
+* Recreating and visualizing an expedition - storytelling challenge
+
+####Resources
+
+* 
