@@ -1,0 +1,1 @@
+[Challenges](https://github.com/amnh/HacktheDinos/wiki/Challenges) -|- [Science Notes](https://github.com/amnh/HacktheDinos/wiki/Science-Notes) -|- [Data Sets](https://github.com/amnh/HacktheDinos/wiki/Data-Sets)
