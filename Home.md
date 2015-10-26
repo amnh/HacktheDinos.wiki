@@ -2,6 +2,7 @@
 
 * [Challenges](https://github.com/amnh/HacktheDinos/wiki/Challenges)
 * [Science Notes](https://github.com/amnh/HacktheDinos/wiki/Science-Notes)
+* [Data Sets](https://github.com/amnh/HacktheDinos/wiki/Data-Sets)
 
 The challenge is a 24 hour solution-building event produced by AMNH's BridgeUp: STEM, an educational initiative focused on the intersection of computer science and science with an after-school program for high school girls and underrepresented youth. The challenge starts on Saturday, November 21st at 3pm and runs until Sunday, November 22nd at 6pm. Your team will have about 24 hours to build something that solves some (or all!) of a particular problem statement. You may even collaborate with several teams to work on different aspects of the same solution - Hack The Dinos is all about cooperation, not competition. The emphasis is on building working prototypes, not clickable demos; even if your project is incomplete, having a solid foundation to build upon will be a huge step forward for the advancement of paleontology and can benefit museums around the world.
 
