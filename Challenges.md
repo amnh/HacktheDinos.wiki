@@ -1,6 +1,6 @@
 All challenge pages are listed below; each challenge's page contains links to datasets and formats or downloads of sample files specifically for the solution to that challenge.
 
-* [Dig Up The Past](https://github.com/amnh/HacktheDinos/wiki/Transcribe-Field-Notes-From-Dinosaur-Expeditions)
+* [Dig Up The Past](https://github.com/amnh/HacktheDinos/wiki/Transcribe-Field-Notes-From-Dinosaur-Expeditions): A System to Transcribe Field Notes from Dinosaur Expeditions
 
 * [Bone Explorer](https://github.com/amnh/HacktheDinos/wiki/Bone-Explorer)
 
