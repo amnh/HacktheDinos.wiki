@@ -9,10 +9,12 @@
 1. when was scan taken
 1. what was voltage when CT was taken
 1. who scanned it
-	
+
+####Solutions
 CMS for updating
 
 Front end for searching
 
-### Example Site
+####Resources
+
 [Digimorph](http://digimorph.org/index.phtml)
