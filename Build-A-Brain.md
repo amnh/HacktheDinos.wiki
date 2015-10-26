@@ -1,3 +1,3 @@
-Automate the process of comparing values in CT scans to reverse engineer dinosaur brain cases
+###Automate the Comparing of Values to Reverse Engineer Dinosaur Brains
 
 Machine learning, machine vision, medical imaging
