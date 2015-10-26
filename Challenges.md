@@ -2,7 +2,7 @@ All challenge pages are listed below; each challenge's page contains links to da
 
 * [Dig Up The Past](https://github.com/amnh/HacktheDinos/wiki/Transcribe-Field-Notes-From-Dinosaur-Expeditions): A System to Transcribe Field Notes from Dinosaur Expeditions
 
-* [Bone Explorer](https://github.com/amnh/HacktheDinos/wiki/Bone-Explorer)
+* [Bone Explorer](https://github.com/amnh/HacktheDinos/wiki/Bone-Explorer): A System to Browse and Download CT Scans of Specimens
 
 * [Trees To Data](https://github.com/amnh/HacktheDinos/wiki/Trees-To-Data)
 
