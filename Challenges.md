@@ -4,7 +4,7 @@ All challenge pages are listed below; each challenge's page contains links to da
 
 * [Bone Explorer](https://github.com/amnh/HacktheDinos/wiki/Bone-Explorer): A System to Browse and Download CT Scans of Specimens
 
-* [Trees To Data](https://github.com/amnh/HacktheDinos/wiki/Trees-To-Data)
+* [Trees To Data](https://github.com/amnh/HacktheDinos/wiki/Trees-To-Data): Convert PDFs of Evolutionary Trees into Data
 
 * [Educational Dino Game](https://github.com/amnh/HacktheDinos/wiki/Educational-Dino-Game)
 
