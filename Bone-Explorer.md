@@ -17,4 +17,4 @@ Front end for searching
 
 ####Resources
 
-[Digimorph](http://digimorph.org/index.phtml)
+* [Digimorph](http://digimorph.org/index.phtml)
