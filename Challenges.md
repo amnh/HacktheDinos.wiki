@@ -10,6 +10,6 @@ All challenge pages are listed below; each challenge's page contains links to da
 
 * [Digitize The Dinos](https://github.com/amnh/HacktheDinos/wiki/Digitize-The-Specimen-Catalog): Digitize and Unify the Specimen Catalog
 
-* [Dino Captcha](https://github.com/amnh/HacktheDinos/wiki/Image-Cataloging)
+* [Dino Captcha](https://github.com/amnh/HacktheDinos/wiki/Image-Cataloging): Tag and Identify Photographic Images of Specimens
 
 * [Build A Brain](https://github.com/amnh/HacktheDinos/wiki/Build-A-Brain)
