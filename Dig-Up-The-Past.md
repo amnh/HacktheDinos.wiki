@@ -1,4 +1,4 @@
-###Transcribe Field Notes From Dinosaur Expeditions
+###A System to Transcribe Field Notes from Dinosaur Expeditions
 
 Transcribe field notes (crowdsourcing / web app)
 
