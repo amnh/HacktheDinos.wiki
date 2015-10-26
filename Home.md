@@ -1,4 +1,4 @@
-Welcome to the Hack The Dinos challenge wiki!
+#Welcome To The Hack The Dinos Challenge!
 
 * [challenges](https://github.com/amnh/HacktheDinos/wiki/Challenges)
 
