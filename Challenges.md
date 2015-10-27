@@ -6,7 +6,7 @@ All challenge pages are listed below; each challenge's page contains links to da
 
 * [**Dig Up The Past**](https://github.com/amnh/HacktheDinos/wiki/Dig-Up-The-Past): A System to Transcribe Field Notes from Dinosaur Expeditions
 
-* [**Digitize The Dinos**](https://github.com/amnh/HacktheDinos/wiki/Digitize-The-Specimen-Catalog): Digitize and Unify the Specimen Catalog
+* [**Digitize The Dinos**](https://github.com/amnh/HacktheDinos/wiki/Digitize-The-Dinos): Digitize and Unify the Specimen Catalog
 
 * [**Dino Captcha**](https://github.com/amnh/HacktheDinos/wiki/Image-Cataloging): Tag and Identify Photographic Images of Specimens
 
