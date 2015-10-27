@@ -10,6 +10,6 @@ All challenge pages are listed below; each challenge's page contains links to da
 
 * [**Dino Captcha**](https://github.com/amnh/HacktheDinos/wiki/Image-Cataloging): Tag and Identify Photographic Images of Specimens
 
-* [**Dino Games**](https://github.com/amnh/HacktheDinos/wiki/Educational-Dino-Game)
+* [**Dino Games**](https://github.com/amnh/HacktheDinos/wiki/Dino-Games): Make Educational Games that Teach Dino Facts
 
 * [**Trees To Data**](https://github.com/amnh/HacktheDinos/wiki/Trees-To-Data): Convert PDFs of Evolutionary Trees into Data
