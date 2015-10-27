@@ -11,9 +11,9 @@ There are several tasks in this challenge that can be addressed by multiple team
 * Be able to download that file
 * Display additional information about the species, metadata about the file, including:
 
->     1) when was scan taken
->     2) what was voltage when CT was taken
->     3) who scanned it
+>     1) When was scan taken
+>     2) What was voltage when CT was taken
+>     3) Who scanned it
 
 ####Solutions
 
