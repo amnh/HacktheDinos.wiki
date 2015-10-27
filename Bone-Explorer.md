@@ -2,7 +2,7 @@
 
 ####Background
 
-The museum has approximately 10 Terabytes of X-ray CT scans ("cat scans") of fossils. They need an easy and useful application that will allow them to search an archive of images and information about the images.
+The museum has approximately 10 TeraBytes of X-ray CT scans ("cat scans") of fossils. They need an easy and useful application that will allow them to search an archive of images and information about the images.
 
 There are several tasks in this challenge that can be addressed by multiple teams. User Experience can be greatly improved, especially where [search interfaces](http://digimorph.org/advancedsearch.phtml) are concerned.
 
