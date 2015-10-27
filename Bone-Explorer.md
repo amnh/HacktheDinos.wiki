@@ -10,9 +10,9 @@ There are several tasks in this challenge that can be addressed by multiple team
 * Show the quality of scan for a taxon (species)
 * Be able to download that file
 * Display additional information about the species, metadata about the file, including:
-1. when was scan taken
-1. what was voltage when CT was taken
-1. who scanned it
+1) when was scan taken
+2) what was voltage when CT was taken
+3) who scanned it
 
 ####Solutions
 
@@ -24,3 +24,4 @@ There are several tasks in this challenge that can be addressed by multiple team
 ####Resources
 
 * [**Digimorph**](http://digimorph.org/index.phtml) - a National Science Foundation dynamic archive of information on digital morphology and high-resolution X-ray computed tomography of biological specimens at the University of Texas in Austin.
+* Data formats
