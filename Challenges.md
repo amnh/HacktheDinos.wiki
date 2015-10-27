@@ -12,6 +12,6 @@ All challenge pages are listed below; each challenge's page contains links to da
 
 * [**Dino Games**](https://github.com/amnh/HacktheDinos/wiki/Dino-Games): Make Educational Games that Teach Dino Facts
 
-* [**Dino Viz**](https://github.com/amnh/HacktheDinos/wiki/Dino-Viz): 
+* [**Dino Viz**](https://github.com/amnh/HacktheDinos/wiki/Dino-Viz): Create Visualizations of Dinosaur Data
 
 * [**Trees To Data**](https://github.com/amnh/HacktheDinos/wiki/Trees-To-Data): Convert PDFs of Evolutionary Trees into Data
