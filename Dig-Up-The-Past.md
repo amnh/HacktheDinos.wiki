@@ -2,18 +2,18 @@
 
 ####Background
 
-Transcribe field notes (crowdsourcing / web app)
+Paleontologists throughout the 20th century used field notebooks to keep detailed logs of their expeditions. These notes have been scanned in as images, but have never been converted into data or analyzed for potentially relevant pieces of information that could lead to new understanding of past expeditions.
 
-Tag year, geoloc lat / long
+Other crowdsourcing systems like Zooniverse have had great success enlisting the general public to the cause of citizen science. We would like to build a web application to allow the public to transcribe field notes, potentially to have several people assigned to the same scans to corroborate transcriptions. We could also potentially combine multiple data sets from collections to locate species, specimens on maps or otherwise connect scanned in pages of expedition notes to images of specimens or their metadata.
 
-Combine data from collections to locate species, specimens
+* Tag year
+* Tag geolocation latitude / longitude
 
 ####Solutions
 
-* Provide example links of excellent crowdsourcing apps
-* 2-3 teams depending on complexity of user interface / interaction, user experience
-* Recreating and visualizing an expedition - storytelling challenge
+* Devise a user interface which will allow individuals to mark locations on maps, dynamically zoom in to areas of text (this should be modified in consideration of examples of scanned in notes)
+* Create a system for recreating and visualizing an expedition - a storytelling challenge
 
 ####Resources
 
-* 
+* Provide example links of excellent crowdsourcing apps
