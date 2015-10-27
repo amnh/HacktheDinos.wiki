@@ -2,19 +2,25 @@
 
 ####Background
 
-* quality of scan for a taxon (species)
-* be able to download that file
-* additional information
+The museum has approximately 10 Terabytes of X-ray CT scans ("cat scans") of fossils. They need an easy and useful application that will allow them to search an archive of images and information about the images.
 
+There are several tasks in this challenge that can be addressed by multiple teams. User Experience can be greatly improved, especially where [search interfaces](http://digimorph.org/advancedsearch.phtml) are concerned.
+
+**Data Requirements:**
+* Show the quality of scan for a taxon (species)
+* Be able to download that file
+* Display additional information about the species, metadata about the file, including:
 1. when was scan taken
 1. what was voltage when CT was taken
 1. who scanned it
 
 ####Solutions
-CMS for updating
 
-Front end for searching
+* The front end of a Content Management System for maintaining existing scans of data, including their metadata
+* A search interface that better serves the needs of the paleontologists
+* A back end API that can recall the metadata for images in the archive
+* Unifying multiple datasets to improve the quality and synthesis of metadata
 
 ####Resources
 
-* [Digimorph](http://digimorph.org/index.phtml)
+* [**Digimorph**](http://digimorph.org/index.phtml) - a National Science Foundation dynamic archive of information on digital morphology and high-resolution X-ray computed tomography of biological specimens at the University of Texas in Austin.
