@@ -4,7 +4,7 @@ All challenge pages are listed below; each challenge's page contains links to da
 
 * [**Build A Brain**](https://github.com/amnh/HacktheDinos/wiki/Build-A-Brain): Automate the Comparing of Values to Reverse Engineer Dinosaur Brains
 
-* [**Dig Up The Past**](https://github.com/amnh/HacktheDinos/wiki/Transcribe-Field-Notes-From-Dinosaur-Expeditions): A System to Transcribe Field Notes from Dinosaur Expeditions
+* [**Dig Up The Past**](https://github.com/amnh/HacktheDinos/wiki/Dig-Up-The-Past): A System to Transcribe Field Notes from Dinosaur Expeditions
 
 * [**Digitize The Dinos**](https://github.com/amnh/HacktheDinos/wiki/Digitize-The-Specimen-Catalog): Digitize and Unify the Specimen Catalog
 
