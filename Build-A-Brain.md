@@ -1,4 +1,4 @@
-###Automate the Comparing of Values to Reverse Engineer Dinosaur Brains
+###Automate the Comparing of Image Values to Reverse Engineer Dinosaur Brains
 
 Machine learning, machine vision, medical imaging
 
