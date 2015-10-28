@@ -3,11 +3,15 @@
 ####Background
 
 Half of fossil mammal collection is Frick collection
+
 World famous
+
 Not catalog into the AMNH system
+
 Frick Shipping Records - Frick number is a 3 part number
 
 [Location]-[Numbers Indicating Box]-[Unique Specimen Number]
+
 Partial list of possible locations (AINS, A, CLAR, S)
 
 Example: AINS-12-3456
@@ -15,6 +19,7 @@ Example: AINS-12-3456
 As an item is requested, a number is assigned
 
 Sometimes typewritten, sometimes handwritten
+
 Red ink handwritten annotations of assigning AMNH numbers also must be captured
 
 ####Solutions
