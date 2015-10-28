@@ -25,4 +25,4 @@ There are several tasks in this challenge that can be addressed by multiple team
 ####Resources
 
 * [**Digimorph**](http://digimorph.org/index.phtml) - a National Science Foundation dynamic archive of information on digital morphology and high-resolution X-ray computed tomography of biological specimens at the University of Texas in Austin.
-* Data formats
+* Data formats - 1) Image stack of TIFF files, 2) .pca files with metadata.
