@@ -4,7 +4,7 @@ All challenge pages are listed below; each challenge's page contains links to da
 
 * [**Bone Explorer**](https://github.com/amnh/HacktheDinos/wiki/Bone-Explorer): A System to Browse and Download CT Scans of Specimens
 
-* [**Build A Brain**](https://github.com/amnh/HacktheDinos/wiki/Build-A-Brain): Automate the Comparing of Values to Reverse Engineer Dinosaur Brains
+* [**Build A Brain**](https://github.com/amnh/HacktheDinos/wiki/Build-A-Brain): Automate the Comparing of Image Values to Reverse Engineer Dinosaur Brains
 
 * [**Card Catalog Crowdsourcer**](https://github.com/amnh/HacktheDinos/wiki/Card-Catalog-Crowdsourcer): A System To Crowdsource Transcription Of Card Catalog Entries
 
