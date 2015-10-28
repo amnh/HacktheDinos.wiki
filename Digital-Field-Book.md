@@ -1,0 +1,3 @@
+###Create A Mobile App To Aid Paleontologists In Documenting Expeditions
+
+That would be a really useful app. I don't think there is an app like that, at least one that is geared towards scientific expeditions. Other features I can think of off the top of my head are: "shopping list" (or general to-do list), sharing feature with collaborators, digital "catalog cards" to document your specimens (and one with an "export" feature that would be great for transferring the information to a collections database to avoid issues we talked about in the meeting today). I think it's definitely worth having it as one of our challenges and we wouldn't really need to supply data for that prior to the event.
