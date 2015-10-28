@@ -1,12 +1,12 @@
 All challenge pages are listed below; each challenge's page contains links to datasets and formats or downloads of sample files specifically for the solution to that challenge.
 
+* [**Backyard Expedition App**](): Educational App For Submitting "Backyard Fossils" To The Museum
+
 * [**Bone Explorer**](https://github.com/amnh/HacktheDinos/wiki/Bone-Explorer): A System to Browse and Download CT Scans of Specimens
 
 * [**Build A Brain**](https://github.com/amnh/HacktheDinos/wiki/Build-A-Brain): Automate the Comparing of Values to Reverse Engineer Dinosaur Brains
 
 * [**Dig Up The Past**](https://github.com/amnh/HacktheDinos/wiki/Dig-Up-The-Past): A System to Transcribe Field Notes from Dinosaur Expeditions
-
-* [**Frick Fossil Finder**](https://github.com/amnh/HacktheDinos/wiki/Frick-Fossil-Finder): Crowdsourcing System To Catalog The World Famous Frick Collection
 
 * [**Dino Captcha**](https://github.com/amnh/HacktheDinos/wiki/Dino-Captcha): Tag and Identify Photographic Images of Specimens
 
@@ -14,7 +14,7 @@ All challenge pages are listed below; each challenge's page contains links to da
 
 * [**Dino Viz**](https://github.com/amnh/HacktheDinos/wiki/Dino-Viz): Create Visualizations of Dinosaur Data
 
-* [**Backyard Expedition App**](): Educational App For Submitting "Backyard Fossils" To The Museum
+* [**Frick Fossil Finder**](https://github.com/amnh/HacktheDinos/wiki/Frick-Fossil-Finder): Crowdsourcing System To Catalog The World Famous Frick Collection
 
 * [**Trees To Data**](https://github.com/amnh/HacktheDinos/wiki/Trees-To-Data): Convert PDFs of Evolutionary Trees into Data
 
