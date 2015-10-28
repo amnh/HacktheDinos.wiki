@@ -2,6 +2,7 @@ This page will contain links to data related resources.
 
 ###Data Sets
 * [AMNH Hidden Collections Expedition Data](http://images.library.amnh.org/hiddencollections/resources/)
+* [Online Paleontological Expedition Field Notebooks](http://research.amnh.org/paleontology/notebooks/)
 
 ###Web Sites
 
