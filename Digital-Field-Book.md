@@ -1,7 +1,22 @@
 ###Create A Mobile App To Aid Paleontologists In Documenting Expeditions
 
-That would be a really useful app. I don't think there is an app like that, at least one that is geared towards scientific expeditions. Other features I can think of off the top of my head are: "shopping list" (or general to-do list), sharing feature with collaborators, digital "catalog cards" to document your specimens (and one with an "export" feature that would be great for transferring the information to a collections database to avoid issues we talked about in the meeting today). I think it's definitely worth having it as one of our challenges and we wouldn't really need to supply data for that prior to the event.
+####Background
 
-What would be ideal to supply would be "sketches" of what the app might look like from the expedition leader's perspective. Just hand drawn rough outlines of what you imagine it would look like. And what you've already listed here is a great working set of beginning requirements.
+Connected mobile computing devices and rapid app development have revolutionized many industries with user friendly touchscreen interfaces, a myriad of sensors and peripherals, and awesome computing power in small packages. It's time to make tablets and smartphones a regular fixture in the toolkit of paleontologists and bring "field notes" for scientific expeditions into the 21st century!
 
-Even if it's just a super basic 0.1 version of an app, it could pave the way for all kinds of awesomeness down the road! A tablet (iPad or Surface or whatever) could become an ideal device for taking photos, geotagging specimens, collecting all kinds of data right at the site from the very beginning.
+Features paleontologists are looking for:
+* "Shopping list" (or general to-do list, or checklist) for an expedition
+* Sharing features with collaborators on site and abroad
+* Digital "catalog cards" to document your specimens
+* User defined export formats for documented specimens to directly transfer their data into collections databases
+* Photo and video capture of sites and specimens with automated geotagging
+* Offline satellite maps of sites to tap and flag where specimens are discovered
+
+####Solutions
+
+* Build an app for a tablet that meets the requirements described above
+
+####Resources
+
+* Sketches of app screens from paleontologists
+* Fields for all data to collect on site
