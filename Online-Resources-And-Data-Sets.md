@@ -1,6 +1,7 @@
 This page will contain links to data related resources.
 
 ###Data Sets
+* [AMNH Hidden Collections Expedition Data](http://images.library.amnh.org/hiddencollections/resources/)
 
 ###Web Sites
 
