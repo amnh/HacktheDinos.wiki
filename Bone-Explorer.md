@@ -12,7 +12,7 @@ There are several tasks in this challenge that can be addressed by multiple team
 * Display additional information about the species, metadata about the file, including:
 
 >     1) When was scan taken
->     2) What was voltage when CT was taken
+>     2) What was voltage and current when CT was taken
 >     3) Who scanned it
 
 ####Solutions
