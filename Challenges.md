@@ -8,6 +8,8 @@ All challenge pages are listed below; each challenge's page contains links to da
 
 * [**Dig Up The Past**](https://github.com/amnh/HacktheDinos/wiki/Dig-Up-The-Past): A System to Transcribe Field Notes from Dinosaur Expeditions
 
+* [**Digital Field Book**](https://github.com/amnh/HacktheDinos/wiki/Digital-Field-Book): Create A Mobile App To Aid Paleontologists In Documenting Expeditions
+
 * [**Dino Captcha**](https://github.com/amnh/HacktheDinos/wiki/Dino-Captcha): Tag and Identify Photographic Images of Specimens
 
 * [**Dino Games**](https://github.com/amnh/HacktheDinos/wiki/Dino-Games): Make Educational Games that Teach Dino Facts
