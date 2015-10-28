@@ -16,4 +16,5 @@ Other crowdsourcing systems like Zooniverse have had great success enlisting the
 
 ####Resources
 
+* [Online Paleontological Expedition Field Notebooks](http://research.amnh.org/paleontology/notebooks/)
 * Provide example links of excellent crowdsourcing apps
