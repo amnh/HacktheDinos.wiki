@@ -6,6 +6,8 @@ All challenge pages are listed below; each challenge's page contains links to da
 
 * [**Build A Brain**](https://github.com/amnh/HacktheDinos/wiki/Build-A-Brain): Automate the Comparing of Values to Reverse Engineer Dinosaur Brains
 
+* [**Card Catalog Crowdsourcer**](https://github.com/amnh/HacktheDinos/wiki/Card-Catalog-Crowdsourcer): A System To Crowdsource Transcription Of Card Catalog Entries
+
 * [**Dig Up The Past**](https://github.com/amnh/HacktheDinos/wiki/Dig-Up-The-Past): A System to Transcribe Field Notes from Dinosaur Expeditions
 
 * [**Digital Field Book**](https://github.com/amnh/HacktheDinos/wiki/Digital-Field-Book): Create A Mobile App To Aid Paleontologists In Documenting Expeditions
