@@ -6,7 +6,7 @@ All challenge pages are listed below; each challenge's page contains links to da
 
 * [**Dig Up The Past**](https://github.com/amnh/HacktheDinos/wiki/Dig-Up-The-Past): A System to Transcribe Field Notes from Dinosaur Expeditions
 
-* [**Digitize The Dinos**](https://github.com/amnh/HacktheDinos/wiki/Digitize-The-Dinos): Digitize and Unify the Specimen Catalog
+* [**Frick Fossil Finder**](https://github.com/amnh/HacktheDinos/wiki/Frick-Fossil-Finder): Crowdsourcing System To Catalog The World Famous Frick Collection
 
 * [**Dino Captcha**](https://github.com/amnh/HacktheDinos/wiki/Dino-Captcha): Tag and Identify Photographic Images of Specimens
 
@@ -14,4 +14,7 @@ All challenge pages are listed below; each challenge's page contains links to da
 
 * [**Dino Viz**](https://github.com/amnh/HacktheDinos/wiki/Dino-Viz): Create Visualizations of Dinosaur Data
 
+* [**Backyard Expedition App**](): Educational App For Submitting "Backyard Fossils" To The Museum
+
 * [**Trees To Data**](https://github.com/amnh/HacktheDinos/wiki/Trees-To-Data): Convert PDFs of Evolutionary Trees into Data
+
