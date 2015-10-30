@@ -10,6 +10,6 @@
 
 ####Resources
 
-* 
+* [Official CAPTCHA site](http://www.captcha.net/)
 
 ![](https://github.com/amnh/HacktheDinos/blob/master/images/challenges/specimen_ref.jpg)
