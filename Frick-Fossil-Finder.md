@@ -18,9 +18,16 @@ Example: AINS-12-3456
 
 As an item is requested, a number is assigned
 
-Sometimes typewritten, sometimes handwritten
+The fields of data that appear in the horizontal section at the top of the page refer to every specimen listed on the page below. The Frick shipping number needs to be created from a letter code that we would provide (it doesn’t appear on the page), the box number on the upper right of the page and the individual number in the "Field No." column. So If I told you the letter code for this record was A, then for the specimen listed next to the Field No 88, the Frick shipping number would be A-5-88. The columns/fields we would need out of this project (for every specimen listed on the page) would be:
 
-Red ink handwritten annotations of assigning AMNH numbers also must be captured
+* Frick shipping number - this should be parsed into three parts
+* AMNH catalog number (e.g. F:AM 42326) - this should be parsed into two parts: F:AM and 42326
+* Shipping point
+* Collector - parsed into first and second names
+* Date recorded
+* Date
+* Season at 
+* Description (called Specimen on the page)
 
 ####Solutions
 
@@ -30,6 +37,3 @@ Red ink handwritten annotations of assigning AMNH numbers also must be captured
 ####Resources
 
 * 
-
-
-
