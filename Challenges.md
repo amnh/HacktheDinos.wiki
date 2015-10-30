@@ -14,11 +14,11 @@ All challenge pages are listed below; each challenge's page contains links to da
 
 * [**Dino Captcha**](https://github.com/amnh/HacktheDinos/wiki/Dino-Captcha): Tag and Identify Photographic Images of Specimens
 
-* [**Dino Games**](https://github.com/amnh/HacktheDinos/wiki/Dino-Games): Make Educational Games that Teach Dino Facts
-
 * [**Dino Viz**](https://github.com/amnh/HacktheDinos/wiki/Dino-Viz): Create Visualizations of Dinosaur Data
 
 * [**Frick Fossil Finder**](https://github.com/amnh/HacktheDinos/wiki/Frick-Fossil-Finder): Crowdsourcing System To Catalog The World Famous Frick Collection
+
+* [**Paleo Games**](https://github.com/amnh/HacktheDinos/wiki/Paleo-Games): Make Educational Games that Teach Paleo Facts
 
 * [**Trees To Data**](https://github.com/amnh/HacktheDinos/wiki/Trees-To-Data): Convert PDFs of Evolutionary Trees into Data
 
