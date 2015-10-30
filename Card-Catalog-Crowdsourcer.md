@@ -1,5 +1,7 @@
 ###A System To Crowdsource Transcription Of Card Catalog Entries
 
+####Background
+
 Perissodactyla and fossil mammals
 
 400,000 fossil mammal specimens
@@ -28,4 +30,9 @@ A tool to parse text of verbatim data versus codified rule descriptions
 
 The fields from the cards that we are interested in are catalog number (in the first card this is the number on the upper left of the card; in the second card, the number appears in the field 053 Cat. No.). The end result would be 4 columns/fields of data: catalog number (if the catalog number has a letter suffix, it should be parsed out), verbatim descriptions, title and description.
 
-[Sample Catalog Card](https://github.com/amnh/HacktheDinos/blob/master/images/challenges/CatalogCardsElements.pdf)
+####Solutions
+
+
+####Resources
+
+* [Sample Catalog Card](https://github.com/amnh/HacktheDinos/blob/master/images/challenges/CatalogCardsElements.pdf)
