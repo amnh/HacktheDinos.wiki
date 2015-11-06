@@ -35,5 +35,5 @@ The fields from the cards that we are interested in are catalog number (in the f
 
 ####Resources
 
-* [Sample Catalog Card](https://github.com/amnh/HacktheDinos/blob/master/images/challenges/CatalogCardsElements.pdf)
+* [Sample Catalog Card](https://github.com/amnh/HacktheDinos/blob/master/challenges/Card-Catalog-Crowdsourcer/images/CatalogCardsElements.pdf)
 * [Protocol for data entry](https://github.com/amnh/HacktheDinos/blob/master/challenges/Card-Catalog-Crowdsourcer/documents/DataEntryProtocol.pdf)
