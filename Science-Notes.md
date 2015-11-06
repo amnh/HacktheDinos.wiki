@@ -1,1 +1,0 @@
-Here you will find details about the scientific jargon, museum standards, and other information specific to paleontology.
