@@ -25,7 +25,7 @@ There are several tasks in this challenge that can be addressed by multiple team
 
 ####Solutions
 
-* The front end of a Content Management System for maintaining existing scans of data, including their metadata
+* The front end of a Content Management System for maintaining existing scans of data, uploading new scans and documenting existing museum data (including scan metadata)
 * A search interface that better serves the needs of the paleontologists
 * A back end API that can recall the metadata for images in the archive
 * Unifying multiple datasets to improve the quality and synthesis of metadata
