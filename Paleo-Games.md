@@ -12,4 +12,4 @@ Pterosaurs card game
 ####Resources
 
 * [AMNH Pterosaur Starter Deck](http://phylogame.org/decks/amnh-pterosaur-starter-deck/)
-* [Pterosaur Card Database](https://github.com/amnh/HacktheDinos/blob/master/data/Pterosaur_Card_Database.csv)
+* [Pterosaur Card Database](https://github.com/amnh/HacktheDinos/blob/master/challenges/Paleo-Games/data/Pterosaur_Card_Database.csv)
