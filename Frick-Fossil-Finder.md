@@ -36,5 +36,5 @@ The fields of data that appear in the horizontal section at the top of the page 
 
 ####Resources
 
-* [Sample Frick shipping record](https://github.com/amnh/HacktheDinos/blob/master/images/challenges/FrickShippingRecords.pdf)
+* [Sample Frick shipping record](https://github.com/amnh/HacktheDinos/blob/master/challenges/Frick-Fossil-Finder/images/FrickShippingRecords.pdf)
 * [Protocol for data entry](https://github.com/amnh/HacktheDinos/blob/master/documents/DataEntryProtocol.pdf)
