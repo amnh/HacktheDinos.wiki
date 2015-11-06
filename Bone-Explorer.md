@@ -32,6 +32,6 @@ There are several tasks in this challenge that can be addressed by multiple team
 ####Resources
 
 * [**Digimorph**](http://digimorph.org/index.phtml) - a National Science Foundation dynamic archive of information on digital morphology and high-resolution X-ray computed tomography of biological specimens at the University of Texas in Austin.
-* Image stacks of TIFF files
+* Image stacks of TIFF files (cloud storage for easy access)
 * .pca files with metadata - need translation of file format / parameters
 * Sit down with the paleontologists and understand their needs for searching scans
