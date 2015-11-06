@@ -8,6 +8,8 @@ There are several tasks in this challenge that can be addressed by multiple team
 
 **Data Requirements:**
 * Show the quality of scan for a taxon (species)
+* Specimen number
+* Species name
 * Be able to download that file
 * Display additional information about the species, metadata about the file, including:
 
@@ -34,4 +36,3 @@ There are several tasks in this challenge that can be addressed by multiple team
 * Image stacks of TIFF files
 * .pca files with metadata - need translation of file format / parameters
 * Sit down with the paleontologists and understand their needs for searching scans
-
