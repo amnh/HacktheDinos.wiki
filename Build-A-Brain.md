@@ -6,7 +6,7 @@ A current research project at the museum is rebuilding the brain structures from
 
 ####Solutions
 
-
+* Software which 
 
 ####Resources
 
@@ -14,4 +14,5 @@ A current research project at the museum is rebuilding the brain structures from
 * [GE Phoenix CT scanner](https://www.gemeasurement.com/inspection-and-non-destructive-testing)
 * myVGL viewer - freely available software to view vg project files
 * Description of manual process with examples of how it is currently done
-* CT images
+* CT image stacks
+* [ImageJ2](https://github.com/imagej/imagej) - used to enhance contrast in grayscale images, could be useful for many aspects of solutions for this challenge
