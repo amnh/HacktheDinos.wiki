@@ -10,6 +10,8 @@ We're looking for creative ways to visualize paleontological data. A fresh look 
 * Relationships between species (ancient and modern)
 * Another example - biogeography, show diversity of species as related to location but on an ancient map instead of a modern one (see Paleobiology for fossils found in U.S. - what if it was mapped to what the continents looked like during the Cretaceous?)
 
+* Diversity curves over time
+
 ####Resources
 
 * Example site [Onezoom Tree of Life Explorer](http://www.onezoom.org) and its [software](http://www.onezoom.org/software.htm)
