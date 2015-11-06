@@ -17,5 +17,6 @@ Crowdsourcing systems like Zooniverse have had great success enlisting the gener
 
 ####Resources
 
+* [Original AMNH notebooks page](http://research.amnh.org/paleontology/notebooks/)
 * [Paleontological Expedition Field Notebook images and data](https://github.com/amnh/HacktheDinos/tree/master/challenges/Dig-Up-The-Past)
 * Provide example links of excellent crowdsourcing apps
