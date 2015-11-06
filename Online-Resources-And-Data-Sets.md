@@ -4,6 +4,9 @@ This page will contain links to data related resources.
 * [AMNH Hidden Collections Expedition Data](http://images.library.amnh.org/hiddencollections/resources/)
 * [Online Paleontological Expedition Field Notebooks](http://research.amnh.org/paleontology/notebooks/)
 
+###Science Notes
+* To be added as necessary
+
 ###Web Sites
 
 * [Paleontology Portal Collections Management](http://collections.paleo.amnh.org/): This site is a resource on collection management for fossil collections. Contains tons of information and links relevant to specimens.
