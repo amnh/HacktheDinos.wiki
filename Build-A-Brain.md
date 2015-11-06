@@ -8,6 +8,7 @@ A current research project at the museum is rebuilding the brain structures from
 
 * Software or scripts which may enhance local contrast of images in stack to improve edge detection (say between bone and deposited rock)
 * Making a 3D model of just the skull without air or sedimentary rock surrounding the skull (turning the TIFF image stack into .stl files)
+* Based on skull reconstruction model, create the reverse cast and output an STL
 
 ####Resources
 
