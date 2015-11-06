@@ -9,8 +9,9 @@ We're looking for creative ways to visualize paleontological data. A fresh look 
 * Show impact of evolution on skeletal structure (for example, with CT scans, fossil skull morphs to modern skull)
 * Relationships between species (ancient and modern)
 * Another example - biogeography, show diversity of species as related to location but on an ancient map instead of a modern one (see Paleobiology for fossils found in U.S. - what if it was mapped to what the continents looked like during the Cretaceous?)
-
+![](https://github.com/amnh/HacktheDinos/blob/master/images/150moll.jpg)
 * Diversity curves over time
+![](https://github.com/amnh/HacktheDinos/blob/master/images/i1540-7063-043-01-0178-f01.jpg)
 
 ####Resources
 
