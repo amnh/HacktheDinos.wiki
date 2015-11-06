@@ -6,7 +6,7 @@ The museum often receives many emails and messages from individuals who believe 
 
 Think you've found a fossil in your backyard? Send details and photographs 
 
-(don't forget to include a ruler for scale)
+(don't forget to tell users to include a ruler for scale)
 
 Carl Mehling at cosm@amnh.org
 
