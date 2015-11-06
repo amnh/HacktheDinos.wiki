@@ -6,7 +6,8 @@ A current research project at the museum is rebuilding the brain structures from
 
 ####Solutions
 
-* Software which 
+* Software or scripts which may enhance local contrast of images in stack to improve edge detection (say between bone and deposited rock)
+* Making a 3D model of just the skull without air or sedimentary rock surrounding the skull (turning the TIFF image stack into .stl files)
 
 ####Resources
 
@@ -15,5 +16,6 @@ A current research project at the museum is rebuilding the brain structures from
 * [GE Phoenix CT scanner](https://www.gemeasurement.com/inspection-and-non-destructive-testing)
 * myVGL viewer - freely available software to view vg project files
 * Description of manual process with examples of how it is currently done
+* Screen capture of VG studio showing outline of bone manually created by human
 * CT image stacks
 * [ImageJ2](https://github.com/imagej/imagej) - used to enhance contrast in grayscale images, could be useful for many aspects of solutions for this challenge
