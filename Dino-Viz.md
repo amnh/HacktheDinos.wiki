@@ -15,3 +15,4 @@ We're looking for creative ways to visualize paleontological data. A fresh look 
 * Example site [Onezoom Tree of Life Explorer](http://www.onezoom.org) and its [software](http://www.onezoom.org/software.htm)
 * [Fossilworks](http://fossilworks.org/)
 * [Paleobiology](https://paleobiodb.org/#/)
+* More paleo related datasets needed here
