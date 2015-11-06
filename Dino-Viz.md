@@ -6,8 +6,12 @@ We're looking for creative ways to visualize paleontological data. A fresh look 
 
 ####Solutions
 
-* 
+* Show impact of evolution on skeletal structure (for example, with CT scans, fossil skull morphs to modern skull)
+* Relationships between species (ancient and modern)
+* Another example - biogeography, show diversity of species as related to location (see Paleobiology)
 
 ####Resources
 
 * Example site [Onezoom Tree of Life Explorer](http://www.onezoom.org) and its [software](http://www.onezoom.org/software.htm)
+* [Fossilworks](http://fossilworks.org/)
+* [Paleobiology](https://paleobiodb.org/#/)
