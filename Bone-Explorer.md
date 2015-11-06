@@ -2,7 +2,7 @@
 
 ####Background
 
-The museum has approximately 10 TeraBytes of X-ray CT scans ("cat scans") of fossils. They need an easy and useful application that will allow them to search an archive of images and information about the images.
+The museum has approximately 10 Terabytes of X-ray CT scans ("cat scans") of fossils. They need an easy and useful application that will allow them to search an archive of images and information about the images.
 
 There are several tasks in this challenge that can be addressed by multiple teams. User Experience can be greatly improved, especially where [search interfaces](http://digimorph.org/advancedsearch.phtml) are concerned.
 
@@ -12,8 +12,14 @@ There are several tasks in this challenge that can be addressed by multiple team
 * Display additional information about the species, metadata about the file, including:
 
 >     1) When was scan taken
->     2) What was voltage and current when CT was taken
+>     2) KiloVolts (KV) - what was voltage and current when CT was taken
 >     3) Who scanned it
+>     4) Voxel size
+>     5) Number of images
+>     6) Averaging (calibration - number of images to take and average image values)
+>     7) Skip (Averaging plus skip is total number of images)
+>     8) Timing value
+>     9) Current
 
 ####Solutions
 
@@ -27,3 +33,5 @@ There are several tasks in this challenge that can be addressed by multiple team
 * [**Digimorph**](http://digimorph.org/index.phtml) - a National Science Foundation dynamic archive of information on digital morphology and high-resolution X-ray computed tomography of biological specimens at the University of Texas in Austin.
 * Image stacks of TIFF files
 * .pca files with metadata - need translation of file format / parameters
+* Sit down with the paleontologists and understand their needs for searching scans
+
