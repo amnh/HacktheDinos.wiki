@@ -1,13 +1,17 @@
 ###Automate the Comparing of Image Values to Reverse Engineer Dinosaur Brains
 
-Machine learning, machine vision, medical imaging
-
 ####Background
 
+A current research project at the museum is rebuilding the brain structures from reverse casts of fossil skulls. This is done manually by visually checking greyscale values in many hundreds of CT scan TIFF image files. Expensive proprietary software is currently being used to build these 3D models based on the image stacks. Automation of this process could save incredible amounts of time and rapidly advance the state of the research. Is it possible to use machine learning, machine vision, medical imaging advances to address this?
 
 ####Solutions
 
 
+
 ####Resources
 
-* 
+* [Information about the AMNH CT scanner](http://research.amnh.org/mif/node/12)
+* [GE Phoenix CT scanner](https://www.gemeasurement.com/inspection-and-non-destructive-testing)
+* myVGL viewer - freely available software to view vg project files
+* Description of manual process with examples of how it is currently done
+* CT images
