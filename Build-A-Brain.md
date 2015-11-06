@@ -10,6 +10,7 @@ A current research project at the museum is rebuilding the brain structures from
 
 ####Resources
 
+* [Example video of brain reconstruction](https://github.com/amnh/HacktheDinos/blob/master/images/Zanabazar.mov)
 * [Information about the AMNH CT scanner](http://research.amnh.org/mif/node/12)
 * [GE Phoenix CT scanner](https://www.gemeasurement.com/inspection-and-non-destructive-testing)
 * myVGL viewer - freely available software to view vg project files
