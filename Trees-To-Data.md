@@ -13,3 +13,4 @@ There is a large body of scientific literature that contains taxonomies in the f
 * 
 
 ![](https://github.com/amnh/HacktheDinos/blob/master/challenges/Trees-To-Data/images/tree_image_ref.png)
+![](https://github.com/amnh/HacktheDinos/blob/master/challenges/Trees-To-Data/images/Tree1.png)
