@@ -17,5 +17,7 @@ We're looking for creative ways to visualize paleontological data. A fresh look 
 
 * Example site [Onezoom Tree of Life Explorer](http://www.onezoom.org) and its [software](http://www.onezoom.org/software.htm)
 * [Fossilworks](http://fossilworks.org/)
-* [Paleobiology](https://paleobiodb.org/#/)
+* [Paleobiology DB](https://paleobiodb.org/#/)
+* [Paleobiology DB github repo](https://github.com/ropensci/paleobioDB)
+* [Paleobiology Comprehensive R Archive Network packages](https://cran.r-project.org/web/packages/paleobioDB/index.html)
 * More paleo related datasets needed here
