@@ -10,7 +10,7 @@ There is a large body of scientific literature that contains taxonomies in the f
 
 ####Resources
 
-* Output format nested data [sample file](https://github.com/amnh/HacktheDinos/blob/master/challenges/Trees-To-Data/data/Tree1_TextFile.tre)
+* Output format nested data [sample .tre file](https://github.com/amnh/HacktheDinos/blob/master/challenges/Trees-To-Data/data/Tree1_TextFile.tre)
 
 ![](https://github.com/amnh/HacktheDinos/blob/master/challenges/Trees-To-Data/images/tree_image_ref.png)
 ![](https://github.com/amnh/HacktheDinos/blob/master/challenges/Trees-To-Data/images/Tree1.png)
