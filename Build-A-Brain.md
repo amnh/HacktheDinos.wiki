@@ -16,8 +16,8 @@ A current research project at the museum is rebuilding the brain structures from
 * [Example video of brain reconstruction](https://github.com/amnh/HacktheDinos/blob/master/images/Zanabazar.mov)
 * [Information about the AMNH CT scanner](http://research.amnh.org/mif/node/12)
 * [GE Phoenix CT scanner](https://www.gemeasurement.com/inspection-and-non-destructive-testing)
-* myVGL viewer - freely available software to view vg project files
-* Description of manual process with examples of how it is currently done
-* Screen capture of VG studio showing outline of bone manually created by human
 * CT image stacks
 * [ImageJ2](https://github.com/imagej/imagej) - used to enhance contrast in grayscale images, could be useful for many aspects of solutions for this challenge
+* myVGL viewer - freely available software to view vg project files
+* Need description of manual process with examples of how it is currently done
+* Screen capture of VG studio showing outline of bone manually created by human
