@@ -2,17 +2,13 @@
 
 ####Background
 
-The museum often receives many emails and messages from individuals who believe they've found a fossil in their area. Though the odds are low for such a "backyard" find, there's always a real possibility an actual fossil has been found! The goal is to create a system that can be educational for people to learn about fossil identification, manage the flow of messages to the museum, and possibly even help distinguish real discoveries from just another rock.
+The museum often receives many emails and messages from individuals who believe they've found a fossil in their area. Though the odds are low for such a "backyard" find, there's always a real possibility an actual fossil has been found! Currently the only avenue for this service is to contact Carl Mehling via email at cosm@amnh.org.
 
-Think you've found a fossil in your backyard? Send details and photographs 
-
-(don't forget to tell users to include a ruler for scale)
-
-Carl Mehling at cosm@amnh.org
+The goal is to create a system that can be teach people about fossil identification, manage the flow of messages to the museum, and possibly even help distinguish real discoveries from just another rock.
 
 ####Solutions
 
-* Build a mobile app that allows an individual to take a photo, geotag it, describe what they found and how they found it, easily enter other relevant data, and submit to the museum.
+* Build a mobile app that allows an individual to take a photo, geotag it, describe what they found and how they found it, easily enter other relevant data, and submit to the museum. (Don't forget to tell users to include a ruler for scale)
 * Build a web app system that allows the museum to examine, curate, and feature submissions via a web page ("Backyard Find Of The Week"?) and add some text to explain why it is or isn't a fossil.
 * Use sentiment analysis on language of a message from an individual to determine whether or not a fossil could be real?
 * Image recognition to compare actual fossils to non-fossils?
