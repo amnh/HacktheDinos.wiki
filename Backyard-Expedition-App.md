@@ -4,7 +4,7 @@
 
 The museum often receives many emails and messages from individuals who believe they've found a fossil in their area. Though the odds are low for such a "backyard" find, there's always a real possibility an actual fossil has been found! Currently the only avenue for this service is to contact Carl Mehling via email at cosm@amnh.org.
 
-The goal is to create a system that can be teach people about fossil identification, manage the flow of messages to the museum, and possibly even help distinguish real discoveries from just another rock.
+The goal is to create a system that can teach people about fossil identification, manage the flow of messages to the museum, and possibly even help distinguish real discoveries from just another rock. The two primary things fossil experts look for are: (1) where the fossils are from (not necessarily where the photo was taken / geotagged); and (2) a well focused image. Having a scale in the photo is good, but is not a requirement. Paleontologists believe it would be very challenging to identify whether an object is a fossil or not without a pair of human eyes. That said, it would still be great to learn from experts on image processing and machine learning whether automated identification is possible. The two docs here provide a good sampling of photos of fossils and pseudofossils.
 
 ####Solutions
 
