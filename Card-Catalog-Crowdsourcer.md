@@ -1,4 +1,4 @@
-###A System To Crowdsource Transcription Of Card Catalog Entries
+###A System To Enable Transcription Of Card Catalog Entries
 
 ####Background
 
