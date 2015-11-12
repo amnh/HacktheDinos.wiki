@@ -21,3 +21,4 @@ Crowdsourcing systems like Zooniverse have had great success enlisting the gener
 * [Paleontological Expedition Field Notebook images and data](https://github.com/amnh/HacktheDinos/tree/master/challenges/Dig-Up-The-Past)
 * [Zooniverse](https://www.zooniverse.org/) - examples of excellent crowdsourcing apps
 * [DIY History](http://diyhistory.lib.uiowa.edu/)
+* [Milky Way Project](http://www.milkywayproject.org/)
