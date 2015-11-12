@@ -18,5 +18,8 @@ Features paleontologists are looking for:
 
 ####Resources
 
-* Sketches of app screens from paleontologists
-* Fields for all data to collect on site
+* Fields for all data to collect on site from paleontologists
+* Mockup ideas for app screens
+
+![](https://github.com/amnh/HacktheDinos/blob/master/challenges/Digital-Field-Book/images/DigitalFieldBook_1.png)
+![](https://github.com/amnh/HacktheDinos/blob/master/challenges/Digital-Field-Book/images/DigitalFieldBook_2.png)
