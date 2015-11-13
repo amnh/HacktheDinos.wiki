@@ -1,4 +1,4 @@
-This page will contain links to data related resources.
+This page contains links to many online resources, which could apply to multiple challenges.
 
 ###Data Sets
 * [AMNH Hidden Collections Expedition Data](http://images.library.amnh.org/hiddencollections/resources/)
