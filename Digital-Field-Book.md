@@ -11,6 +11,9 @@ Features paleontologists are looking for:
 * User defined export formats for documented specimens to directly transfer their data into collections databases
 * Photo and video capture of sites and specimens with automated geotagging
 * Offline satellite maps of sites to tap and flag where specimens are discovered
+* Auto-fill fields of data with specified options (if you already know which localities you're going to excavate) so that the user doesn't have to type up locality names and other repetitive information out in the field
+* Alternatively a "smart" auto-completion function that allows you to complete your entries as you type based on previous field values (kind of like how Excel does it)
+* Allowing upload of PDFs/images or ability to open PDFs/images of research articles and locality maps (see examples under the "Resources" category)
 
 ####Solutions
 
