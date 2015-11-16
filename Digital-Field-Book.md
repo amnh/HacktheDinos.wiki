@@ -17,7 +17,7 @@ Features paleontologists are looking for:
 
 ####Solutions
 
-* Build an app for a tablet that meets the requirements described above
+* Build a responsive web app or native app for tablet/smartphones that meets the requirements described above
 
 ####Resources
 
