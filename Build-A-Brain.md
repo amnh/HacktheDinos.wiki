@@ -21,3 +21,5 @@ A current research project at the museum is rebuilding the brain structures from
 * myVGL viewer - freely available software to view vg project files
 * Need description of manual process with examples of how it is currently done
 * Screen capture of VG studio showing outline of bone manually created by human
+
+![](https://github.com/amnh/HacktheDinos/blob/master/challenges/Build-A-Brain/images/BrainBuilder_ChickenSegmentation.jpg)
