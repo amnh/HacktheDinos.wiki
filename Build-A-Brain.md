@@ -20,6 +20,6 @@ A current research project at the museum is rebuilding the brain structures from
 * [ImageJ2](https://github.com/imagej/imagej) - used to enhance contrast in grayscale images, could be useful for many aspects of solutions for this challenge
 * myVGL viewer - freely available software to view vg project files
 * Need description of manual process with examples of how it is currently done
-* Screen capture below of VG studio showing outline of bone manually created by human
+* Screen capture below of VG studio showing outline of bone manually created by human - the light blue outlines indicate the skull ROI (region of interest) and the dark blue outline is the endocast ROI.
 
 ![](https://github.com/amnh/HacktheDinos/blob/master/challenges/Build-A-Brain/images/BrainBuilder_ChickenSegmentation.jpg)
