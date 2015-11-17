@@ -20,4 +20,4 @@ The fields from the cards that we are interested in are catalog number (in first
 * [Official CAPTCHA site](http://www.captcha.net/)
 * [AMNH Fossil Mammal Type Catalog](http://www.amnh.org/our-research/paleontology/collections/fossil-mammals/amnh-fossil-mammal-type-catalog) - existing data and format
 * [Perissodactyls at AMNH](http://research.amnh.org/paleontology/perissodactyl/)
-* Paleocat
+* [Paleocat](http://research.amnh.org/paleontology/search.php)
