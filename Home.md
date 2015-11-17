@@ -2,6 +2,7 @@
 
 * [Challenges](https://github.com/amnh/HacktheDinos/wiki/Challenges)
 * [Online Resources And Data Sets](https://github.com/amnh/HacktheDinos/wiki/Online-Resources-And-Data-Sets)
+* [Code of Conduct]()
 
 The **Hack The Dinos** challenge is a 24 hour solution-building event produced by [AMNH's BridgeUp: STEM](http://www.amnh.org/learn-teach/adults/bridgeup-stem), an educational initiative focused on the intersection of computer science and science with an after-school program for high school girls and underrepresented youth.
 
