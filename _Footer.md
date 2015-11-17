@@ -1,1 +1,1 @@
-[Challenges](https://github.com/amnh/HacktheDinos/wiki/Challenges) --|-- [Online Resources And Data Sets](https://github.com/amnh/HacktheDinos/wiki/Online-Resources-And-Data-Sets) --|-- [Home](https://github.com/amnh/HacktheDinos/wiki/)
+[Challenges](https://github.com/amnh/HacktheDinos/wiki/Challenges) --|-- [Online Resources And Data Sets](https://github.com/amnh/HacktheDinos/wiki/Online-Resources-And-Data-Sets) --|-- [Code of Conduct](https://github.com/amnh/HacktheDinos/blob/master/README.md) --|-- [Home](https://github.com/amnh/HacktheDinos/wiki/)
