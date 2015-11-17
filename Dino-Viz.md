@@ -20,4 +20,5 @@ We're looking for creative ways to visualize paleontological data. A fresh look 
 * [Paleobiology DB](https://paleobiodb.org/#/)
 * [Paleobiology DB github repo](https://github.com/ropensci/paleobioDB)
 * [Paleobiology Comprehensive R Archive Network packages](https://cran.r-project.org/web/packages/paleobioDB/index.html)
-* More paleo related datasets needed here
+* [Plot.ly](https://plot.ly/) - for scientific plots
+* [Chart.js](http://www.chartjs.org/) - for chart visualizations
