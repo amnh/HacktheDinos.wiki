@@ -13,6 +13,7 @@ This page contains links to many online resources, which could apply to multiple
 * [Paleontology Data and Data Management](http://collections.paleo.amnh.org/21/data-and-data-management)
 * [Paleocat Data Diagram](http://collections.paleo.amnh.org/assets/paleocat_diagram.pdf): Shows the fields of data collected.
 * [Paleocat](http://research.amnh.org/paleontology/search.php)
+* [The Fossil Forum](http://www.thefossilforum.com/)
 
 ####Other sites of interest
 
