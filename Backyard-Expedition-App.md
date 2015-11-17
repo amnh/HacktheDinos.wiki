@@ -20,5 +20,5 @@ Sample text for users: _"Thanks for submitting your specimen! We'd be happy to h
 
 * [Existing Fossil Submission Page](http://www.amnh.org/our-research/paleontology/about-the-division/more/fossil-identification): Contains content, images
 * [Images from submissions](https://github.com/amnh/HacktheDinos/tree/master/challenges/Backyard-Expedition-App/images)
-* Email text of submissions
+* [Submission data file 1]() - contains email text of submissions and responses
 * "Rules" for weighing the possibility of actual fossil: include geotagging / location (some regions are more likely to have fossils than others)
