@@ -7,7 +7,7 @@ There is a large body of scientific literature that contains taxonomies in the f
 ####Solutions
 
 * Machine vision, character recognition, turn a tree into a data structure
-* Create a crowdsourcing system to allow people to easily transcribe nested tree structures
+* Create a crowdsourcing system to allow people to easily transcribe nested tree structures into the formats below
 
 ####Resources
 
