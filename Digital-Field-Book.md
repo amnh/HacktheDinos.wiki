@@ -22,6 +22,8 @@ Features paleontologists are looking for:
 ####Resources
 
 * Fields for all data to collect on site from paleontologists
+* Photo / scan of actual handwritten field book
+* Photo / scan of "master" field book combining multiple researchers' field books
 * Mockup ideas for app screens
 
 ![](https://github.com/amnh/HacktheDinos/blob/master/challenges/Digital-Field-Book/images/DigitalFieldBook_1.png)
