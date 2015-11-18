@@ -17,6 +17,8 @@ A current research project at the museum is rebuilding the brain structures from
 * [Information about the AMNH CT scanner](http://research.amnh.org/mif/node/12)
 * [GE Phoenix CT scanner](https://www.gemeasurement.com/inspection-and-non-destructive-testing)
 * CT image stacks
+* CT image stacks of TIFF files _**(Please ask Hack the Dinos organizers for the USB stick containing images)**_
+* .pca files with metadata - need translation of file format / parameters _**(Please ask Hack the Dinos organizers for the USB stick containing .pca files)**_
 * [ImageJ2](https://github.com/imagej/imagej) - used to enhance contrast in grayscale images, could be useful for many aspects of solutions for this challenge
 * myVGL viewer - freely available software to view vg project files
 * Video depicting manual process, an example of how it is currently done
