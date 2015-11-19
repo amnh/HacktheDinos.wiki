@@ -14,9 +14,9 @@ All challenge pages are listed below; each challenge's page contains links to da
 
 * [**Dino Viz**](https://github.com/amnh/HacktheDinos/wiki/Dino-Viz): Create Visualizations of Dinosaur Data (**As many solutions as needed**)
 
-* [**Frick Fossil Finder**](https://github.com/amnh/HacktheDinos/wiki/Frick-Fossil-Finder): Crowdsourcing System To Catalog The World Famous Frick Collection
+* [**Frick Fossil Finder**](https://github.com/amnh/HacktheDinos/wiki/Frick-Fossil-Finder): Crowdsourcing System To Catalog The World Famous Frick Collection (**2 solutions**)
 
 * [**Paleo Games**](https://github.com/amnh/HacktheDinos/wiki/Paleo-Games): Make Educational Games that Teach Paleo Facts (**As many solutions as needed**)
 
-* [**Trees To Data**](https://github.com/amnh/HacktheDinos/wiki/Trees-To-Data): Convert PDFs of Evolutionary Trees into Data
+* [**Trees To Data**](https://github.com/amnh/HacktheDinos/wiki/Trees-To-Data): Convert PDFs of Evolutionary Trees into Data (**2 solutions**)
 
