@@ -7,6 +7,9 @@ This page contains links to many online resources, which could apply to multiple
 ###Science Notes
 * To be added as necessary
 
+###Tools
+* [Association of Applied Paleontological Sciences photo scale](http://www.aaps.net/images/aaps-photoscale-lg.jpg)
+
 ###Web Sites
 
 * [Paleontology Portal Collections Management](http://collections.paleo.amnh.org/): This site is a resource on collection management for fossil collections. Contains tons of information and links relevant to specimens.
@@ -26,39 +29,20 @@ This page contains links to many online resources, which could apply to multiple
 * [The Paleontology Portal](http://www.paleoportal.org/)
 * [The Internet Archive - Osborn Monographs](http://www.amnh.org/our-research/paleontology/collections/vertebrate-paleontology-archives/osborn-monographs)
 
-
-* http://www.library.csi.cuny.edu/dept/as/geo/nysga.html - New York State Geological Association
-* http://www.albany.net/~go/newyorker/ - New York Geology Resource Page
-* http://zircon.geology.union.edu/Gildner/stack.html - Mowhawk Valley Fossils
-* http://bingweb.binghamton.edu/~kwilson/home.htm - New York Paleontology - Fossils of the Empire State and the Strata They Are Found In  
-* http://www.state.nj.us/dep/njgs/index.html - New Jersey Geological Survey
-* http://www.ganj.org/index.htm - Geological Association of New Jersey 
-* http://www.state.nj.us/state/museum/musidx.html - New Jersey State Museum 
-* http://www.njpaleo.com/ - New Jersey Paleontological Society
-* http://www.dcnr.state.pa.us/topogeo/indexbig.htm - Pennsylvania Topographic & Geologic Survey
-* http://home.earthlink.net/~skurth/dvps.htm - The Delaware Valley Paleontological Society
+* [USGS Paleontology Page](http://geology.er.usgs.gov/paleo/)
+* [Fossils, Rocks, and Time by USGS](http://pubs.usgs.gov/gip/fossils/intro.html)
 * http://www.uic.edu/orgs/paleo/homepage.html - Paleontology Society
 * http://www.vertpaleo.org/ - Society of Vertebrate Paleontology
-* http://geology.er.usgs.gov/paleo/ - USGS Paleontology Page
 * http://www.englib.cornell.edu/pri/pri1.html - Paleontological Research Institution 
-* http://ukanaix.cc.ukans.edu/~paleo/ - Paleontological Institute - The University of Kansas 
 * http://www.ucmp.berkeley.edu/Paleonet/PalAss/ - The Paleontological Association 
 * http://www.ucmp.berkeley.edu/Paleonet/ - Paleonet
-* http://homepages.uc.edu/~handgl/dredgers.htm - Dry Dredgers
-* http://www.ao.net/~ffh/ffhweb/ffhweb.htm - Florida Fossil Hunters
 * http://ucs.orst.edu/~joneste/rubenlab.htm - Vertebrate Paleobiology Lab at Oregon State University
 * http://www.iwaynet.net/~mperona/home.htm - The Fossil Hunter
-* http://ibs.uel.ac.uk/ibs/palaeo/indexst.htm - International Organization of Paleobotany
-* http://www.uni-wuerzburg.de/mineralogie/palbot1.html - Links for Paleobotanists (University of Wurzburg, Inst. of Mineralogy)
 * http://www.agiweb.org/ - American Geological Institute
 * http://www.geosociety.org/index.html - Geological Society of America
-* http://www.usgs.gov/ - United States Geological Survey
 * http://www.lib.berkeley.edu/EART/surveys.html - Geological Surveys & Natural Resources Departments, Associations & Societies
 * http://www.ces.clemson.edu/~frsias/efmls.html - The Eastern Federation of Mineralogical and Lapidary Societies, Inc.
 * http://www.kgs.ukans.edu/aasg/aasg.html - Association of American State Geologists
-* http://www.sepm.org/sepm.html - Society for Sedimentary Geology
-* http://www.earthscienceworld.org/ - Earth Science World  
-* http://www.acnatsci.org/ - Academy of Natural Sciences
 * http://www.dmnh.org/index2.htm - Denver Museum of Natural History
 * http://www.utah.com/destin/rockym/npdnm.htm - Dinosaur National Monument, Utah
 * http://www.dinosaurstatepark.org/ - Dinosaur State Park, Rocky Hill Connecticut
@@ -81,5 +65,5 @@ This page contains links to many online resources, which could apply to multiple
 * http://dinosaur.uchicago.edu/ - Paul Sereno's Dinosaur Web Site
 * http://www.wy.blm.gov/whatwedo/tracsite/track.pages/intro2.html - Red Gulch Dinosaur Track Site
 * http://uwadmnweb.uwyo.edu/artmuseum/jurassic.htm - From Como Bluff to Cultural Icon: Our Enduring Fascination with Dinosaurs
-* http://dinosaurs.eb.com/ - Discovering Dinosaurs
-* http://www.dinosaurweb.com/ - Dinosaur Web
+* [Discovering Dinosaurs](http://dinosaurs.eb.com/)
+* [Dinosaur Web](http://www.dinosaurweb.com/)
