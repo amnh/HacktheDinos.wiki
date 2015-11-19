@@ -1,6 +1,6 @@
 All challenge pages are listed below; each challenge's page contains links to datasets and formats or downloads of sample files specifically for the solution to that challenge.
 
-* [**Backyard Expedition App**](https://github.com/amnh/HacktheDinos/wiki/Backyard-Expedition-App): Educational App For Submitting "Backyard Fossils" To The Museum
+* [**Backyard Expedition App**](https://github.com/amnh/HacktheDinos/wiki/Backyard-Expedition-App): Educational App For Submitting "Backyard Fossils" To The Museum (**4-5 solutions**)
 
 * [**Bone Explorer**](https://github.com/amnh/HacktheDinos/wiki/Bone-Explorer): A System to Browse and Download CT Scans of Specimens
 
