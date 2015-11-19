@@ -12,11 +12,11 @@ All challenge pages are listed below; each challenge's page contains links to da
 
 * [**Digital Field Book**](https://github.com/amnh/HacktheDinos/wiki/Digital-Field-Book): Create A Mobile App To Aid Paleontologists In Documenting Expeditions (**2 solutions**)
 
-* [**Dino Viz**](https://github.com/amnh/HacktheDinos/wiki/Dino-Viz): Create Visualizations of Dinosaur Data
+* [**Dino Viz**](https://github.com/amnh/HacktheDinos/wiki/Dino-Viz): Create Visualizations of Dinosaur Data (**As many solutions as needed**)
 
 * [**Frick Fossil Finder**](https://github.com/amnh/HacktheDinos/wiki/Frick-Fossil-Finder): Crowdsourcing System To Catalog The World Famous Frick Collection
 
-* [**Paleo Games**](https://github.com/amnh/HacktheDinos/wiki/Paleo-Games): Make Educational Games that Teach Paleo Facts
+* [**Paleo Games**](https://github.com/amnh/HacktheDinos/wiki/Paleo-Games): Make Educational Games that Teach Paleo Facts (**As many solutions as needed**)
 
 * [**Trees To Data**](https://github.com/amnh/HacktheDinos/wiki/Trees-To-Data): Convert PDFs of Evolutionary Trees into Data
 
