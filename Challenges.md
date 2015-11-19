@@ -2,7 +2,7 @@ All challenge pages are listed below; each challenge's page contains links to da
 
 * [**Backyard Expedition App**](https://github.com/amnh/HacktheDinos/wiki/Backyard-Expedition-App): Educational App For Submitting "Backyard Fossils" To The Museum (**4-5 solutions**)
 
-* [**Bone Explorer**](https://github.com/amnh/HacktheDinos/wiki/Bone-Explorer): A System to Browse and Download CT Scans of Specimens
+* [**Bone Explorer**](https://github.com/amnh/HacktheDinos/wiki/Bone-Explorer): A System to Browse and Download CT Scans of Specimens (**4 solutions**)
 
 * [**Build A Brain**](https://github.com/amnh/HacktheDinos/wiki/Build-A-Brain): Automate the Comparing of Image Values to Reverse Engineer Dinosaur Brains
 
