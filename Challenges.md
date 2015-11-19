@@ -8,7 +8,7 @@ All challenge pages are listed below; each challenge's page contains links to da
 
 * [**Card Catalog Crowdsourcer**](https://github.com/amnh/HacktheDinos/wiki/Card-Catalog-Crowdsourcer): A System To Enable Transcription Of Card Catalog Entries (**2 solutions**)
 
-* [**Dig Up The Past**](https://github.com/amnh/HacktheDinos/wiki/Dig-Up-The-Past): A System to Transcribe Field Notes from Dinosaur Expeditions
+* [**Dig Up The Past**](https://github.com/amnh/HacktheDinos/wiki/Dig-Up-The-Past): A System to Transcribe Field Notes from Dinosaur Expeditions (**3 solutions**)
 
 * [**Digital Field Book**](https://github.com/amnh/HacktheDinos/wiki/Digital-Field-Book): Create A Mobile App To Aid Paleontologists In Documenting Expeditions (**2 solutions**)
 
