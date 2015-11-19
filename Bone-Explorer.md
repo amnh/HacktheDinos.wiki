@@ -27,8 +27,8 @@ There are several tasks in this challenge that can be addressed by multiple team
 
 * The front end of a Content Management System for maintaining existing scans of data, uploading new scans and documenting existing museum data (including scan metadata)
 * A search interface that better serves the needs of the paleontologists
-* A method for generate preview movies / images to view scans at a glance (script to generate thumbnails?)
-* A back end API that can recall the metadata for images in the archive (parsing .pca file)
+* A method for generating preview movies / images to view scans at a glance (script to generate thumbnails?)
+* A back end API that can recall the metadata for images in the archive (parsing .pca files)
 
 ####Resources
 
