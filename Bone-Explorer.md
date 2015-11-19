@@ -33,6 +33,7 @@ There are several tasks in this challenge that can be addressed by multiple team
 ####Resources
 
 * [**Digimorph**](http://digimorph.org/index.phtml) - a National Science Foundation dynamic archive of information on digital morphology and high-resolution X-ray computed tomography of biological specimens at the University of Texas in Austin.
+* [National Museum of Natural History search interface](http://collections.nmnh.si.edu/search/paleo/)
 * CT image stacks of TIFF files _**(Please ask Hack the Dinos organizers for the USB stick containing images)**_
 * .pca files with metadata - need translation of file format / parameters _**(Please ask Hack the Dinos organizers for the USB stick containing .pca files)**_
 * Sit down with the paleontologists and understand their needs for searching scans
