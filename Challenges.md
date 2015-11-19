@@ -1,4 +1,4 @@
-All challenge pages are listed below; each challenge's page contains links to datasets and formats or downloads of sample files specifically for the solution to that challenge. Each challenge has several solutions that a team of 5 or more people can work on; there are at least 22+ different solutions to create!
+All challenge pages are listed below; each challenge's page contains links to datasets and formats or downloads of sample files specifically for the solution to that challenge. Each challenge has several solutions that a team of 5 or more people can work on; there are at least 22+ different solutions to work on - but if you have more ideas for solutions that use the data or solve the goals of the challenge, please suggest them to Hack The Dinos organizers!
 
 * [**Backyard Expedition App**](https://github.com/amnh/HacktheDinos/wiki/Backyard-Expedition-App): Educational App For Submitting "Backyard Fossils" To The Museum (**4-5 solutions**)
 
