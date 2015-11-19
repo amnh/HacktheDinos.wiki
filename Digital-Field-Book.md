@@ -26,8 +26,8 @@ Some features paleontologists are looking for (not necessarily all version 1.0 r
 ####Resources
 
 * [Gaia GPS](https://www.gaiagps.com/apps/ios/) - potential reference app with offline maps, ability to take photos
-* [Photo / scan of actual handwritten field book](https://github.com/amnh/HacktheDinos/blob/master/challenges/Digital-Field-Book/images/field_notes.jpg)
-* Photo / scan of "master" field book combining multiple researchers' field books
+* Photo / scan of actual handwritten field book
+* [Photo / scan of "master" field book combining multiple researchers' field books](https://github.com/amnh/HacktheDinos/blob/master/challenges/Digital-Field-Book/images/field_notes.jpg)
 * Fields for all data to collect on site from paleontologists
 * Mockup ideas for app screens
 
