@@ -38,7 +38,7 @@ This page contains links to many online resources, which could apply to multiple
 * [New Mexico Museum of Natural History and Science](http://www.nmmnh-abq.mus.nm.us/nmmnh/dinosinnm.html)
 * [The Page Museum at the La Brea Tar Pits, Los Angeles, California](http://www.tarpits.org/)
 * [Royal Tyrrell Museum](http://www.tyrrellmuseum.com/)
-* [National Museum of Natural History - Smithsonian Natural History](http://www.mnh.si.edu/directory.html)
+* [National Museum of Natural History - Smithsonian Natural History](http://www.mnh.si.edu/rc/)
 * [Yale Peabody Museum of Natural History](http://www.peabody.yale.edu/)
 * [The Dinosauria](http://www.ucmp.berkeley.edu/diapsids/dinosaur.html)
 * [Dinosauria On-Line](https://web.archive.org/web/20111005174858/http://dinosauria.com/sitemap.html)
