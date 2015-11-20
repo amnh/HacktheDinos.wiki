@@ -45,6 +45,6 @@ This page contains links to many online resources, which could apply to multiple
 * [Yale Peabody Museum of Natural History](http://www.peabody.yale.edu/)
 * [The Dinosauria](http://www.ucmp.berkeley.edu/diapsids/dinosaur.html)
 * [Dinosauria On-Line](https://web.archive.org/web/20111005174858/http://dinosauria.com/sitemap.html)
-* [The Dinosauricon](http://dinosaur.umbc.edu/index.htm)
+* [The Dinosauricon](https://web.archive.org/web/20000816034045/http://dinosaur.umbc.edu/main/index.html)
 * [National Geographic's Dinorama](http://www.nationalgeographic.com/dinorama/)
 * [Dinosaur Web](http://www.dinosaurweb.com/)
