@@ -20,7 +20,6 @@ This page contains links to many online resources, which could apply to multiple
 
 ####Other sites of interest
 
-* [Agate Fossil Beds](http://www.nps.gov/agfo/)
 * [Dinosaur National Monument](http://www.nps.gov/dino/)
 * [John Day Fossil Beds](http://www.nps.gov/joda/index.htm)
 * [Florissant Paleo Database](http://planning.nps.gov/flfo/default.cfm)
