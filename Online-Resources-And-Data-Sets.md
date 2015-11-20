@@ -29,7 +29,6 @@ This page contains links to many online resources, which could apply to multiple
 * [Fossils, Rocks, and Time by USGS](http://pubs.usgs.gov/gip/fossils/intro.html)
 * [Paleontological Society Educational Resources](http://paleosoc.org/educators/educational-resources/)
 * [Paleonet](http://www.ucmp.berkeley.edu/Paleonet/)
-* [Vertebrate Paleobiology Lab at Oregon State University](http://ucs.orst.edu/~joneste/rubenlab.htm)
 * [The Fossil Hunter](http://www.iwaynet.net/~mperona/home.htm)
 * [Geological Surveys & Natural Resources Departments, Associations & Societies](http://www.lib.berkeley.edu/EART/surveys.html)
 * [Denver Museum of Natural History](http://www.dmnh.org/index2.htm)
