@@ -25,7 +25,7 @@ This page contains links to many online resources, which could apply to multiple
 * [MioMap](http://www.ucmp.berkeley.edu/miomap/index.html) - Miocene Mammal Mapping Project
 * [The Paleontology Portal](http://www.paleoportal.org/) - myriad paleontology resources
 * [The Internet Archive - Osborn Monographs](http://www.amnh.org/our-research/paleontology/collections/vertebrate-paleontology-archives/osborn-monographs)
-* [USGS Paleontology Page](http://geology.er.usgs.gov/paleo/)
+* [USGS Paleontology Pages](http://www.usgs.gov/science/science.php?term=861)
 * [Fossils, Rocks, and Time by USGS](http://pubs.usgs.gov/gip/fossils/intro.html)
 * [Paleontology Society](http://www.uic.edu/orgs/paleo/homepage.html)
 * [Society of Vertebrate Paleontology](http://www.vertpaleo.org/)
