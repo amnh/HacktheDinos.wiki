@@ -35,7 +35,6 @@ This page contains links to many online resources, which could apply to multiple
 * [Field Museum of Natural History, Chicago](https://www.fieldmuseum.org/)
 * [Museum of the Rockies, Bozeman, Montana](https://www.museumoftherockies.org/)
 * [Museum of Paleontology, University of California, Berkeley](http://www.ucmp.berkeley.edu/index.html)
-* [New Mexico Museum of Natural History and Science](http://www.nmmnh-abq.mus.nm.us/nmmnh/dinosinnm.html)
 * [The Page Museum at the La Brea Tar Pits, Los Angeles, California](http://www.tarpits.org/)
 * [Royal Tyrrell Museum](http://www.tyrrellmuseum.com/)
 * [National Museum of Natural History - Smithsonian Natural History](http://www.mnh.si.edu/rc/)
