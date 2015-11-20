@@ -44,7 +44,7 @@ This page contains links to many online resources, which could apply to multiple
 * [Texas Memorial Museum Vertebrate Paleontology & Radiocarbon Laboratory](http://www.utexas.edu/research/vprl/)
 * [Yale Peabody Museum of Natural History](http://www.peabody.yale.edu/)
 * [The Dinosauria](http://www.ucmp.berkeley.edu/diapsids/dinosaur.html)
-* [Dinosauria On-Line](http://www.dinosauria.com/)
+* [Dinosauria On-Line](https://web.archive.org/web/20111005174858/http://dinosauria.com/sitemap.html)
 * [The Dinosauricon](http://dinosaur.umbc.edu/index.htm)
 * [National Geographic's Dinorama](http://www.nationalgeographic.com/dinorama/)
 * [From Como Bluff to Cultural Icon: Our Enduring Fascination with Dinosaurs](http://uwadmnweb.uwyo.edu/artmuseum/jurassic.htm)
