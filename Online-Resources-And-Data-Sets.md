@@ -33,7 +33,6 @@ This page contains links to many online resources, which could apply to multiple
 * [Denver Museum of Natural History](http://www.dmnh.org/index2.htm)
 * [Dinosaur National Monument, Utah](http://www.utah.com/destin/rockym/npdnm.htm)
 * [Dinosaur State Park, Rocky Hill, Connecticut](http://www.dinosaurstatepark.org/)
-* [Falls of the Ohio State Park](http://www.cismall.com/fallsoftheohio/index.html)
 * [Field Museum of Natural History, Chicago](http://www.fmnh.org/)
 * [Museum of the Rockies, Bozeman, Montana](http://museum.montana.edu/)
 * [Museum of Paleontology, University of California, Berkeley](http://www.ucmp.berkeley.edu/index.html)
