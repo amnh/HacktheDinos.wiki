@@ -31,7 +31,6 @@ This page contains links to many online resources, which could apply to multiple
 * [Paleonet](http://www.ucmp.berkeley.edu/Paleonet/)
 * [The Fossil Hunter](https://web.archive.org/web/20000519225036/http://www.iwaynet.net/~mperona/home.htm)
 * [Denver Museum of Nature and Science](http://www.dmns.org/)
-* [Dinosaur National Monument, Utah](http://www.utah.com/destin/rockym/npdnm.htm)
 * [Dinosaur State Park, Rocky Hill, Connecticut](http://www.dinosaurstatepark.org/)
 * [Field Museum of Natural History, Chicago](http://www.fmnh.org/)
 * [Museum of the Rockies, Bozeman, Montana](http://museum.montana.edu/)
