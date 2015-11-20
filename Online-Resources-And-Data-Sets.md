@@ -28,18 +28,17 @@ This page contains links to many online resources, which could apply to multiple
 * [MioMap](http://www.ucmp.berkeley.edu/miomap/index.html)
 * [The Paleontology Portal](http://www.paleoportal.org/)
 * [The Internet Archive - Osborn Monographs](http://www.amnh.org/our-research/paleontology/collections/vertebrate-paleontology-archives/osborn-monographs)
-
 * [USGS Paleontology Page](http://geology.er.usgs.gov/paleo/)
 * [Fossils, Rocks, and Time by USGS](http://pubs.usgs.gov/gip/fossils/intro.html)
-* http://www.uic.edu/orgs/paleo/homepage.html - Paleontology Society
-* http://www.vertpaleo.org/ - Society of Vertebrate Paleontology
-* http://www.englib.cornell.edu/pri/pri1.html - Paleontological Research Institution 
-* http://www.ucmp.berkeley.edu/Paleonet/PalAss/ - The Paleontological Association 
+* [Paleontology Society](http://www.uic.edu/orgs/paleo/homepage.html)
+* [Society of Vertebrate Paleontology](http://www.vertpaleo.org/)
+* [Paleontological Research Institution](http://www.englib.cornell.edu/pri/pri1.html) 
+* [The Paleontological Association](http://www.ucmp.berkeley.edu/Paleonet/PalAss/)
 * [Paleonet](http://www.ucmp.berkeley.edu/Paleonet/)
-* http://ucs.orst.edu/~joneste/rubenlab.htm - Vertebrate Paleobiology Lab at Oregon State University
+* [Vertebrate Paleobiology Lab at Oregon State University](http://ucs.orst.edu/~joneste/rubenlab.htm)
 * [The Fossil Hunter](http://www.iwaynet.net/~mperona/home.htm)
-* http://www.lib.berkeley.edu/EART/surveys.html - Geological Surveys & Natural Resources Departments, Associations & Societies
-* http://www.dmnh.org/index2.htm - Denver Museum of Natural History
+* [Geological Surveys & Natural Resources Departments, Associations & Societies](http://www.lib.berkeley.edu/EART/surveys.html)
+* [Denver Museum of Natural History](http://www.dmnh.org/index2.htm)
 * [Dinosaur National Monument, Utah](http://www.utah.com/destin/rockym/npdnm.htm)
 * [Dinosaur State Park, Rocky Hill, Connecticut](http://www.dinosaurstatepark.org/)
 * http://www.cismall.com/fallsoftheohio/index.html - Falls of the Ohio State Park
