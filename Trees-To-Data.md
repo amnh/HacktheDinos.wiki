@@ -11,6 +11,7 @@ There is a large body of scientific literature that contains taxonomies in the f
 
 ####Resources
 
+* [Explanation of parenthetical tree notation](http://evolution.genetics.washington.edu/phylip/newicktree.html)
 * [FigTree](http://tree.bio.ed.ac.uk/software/figtree/) - reads parenthetical notation of trees and visualizes it in image form
 * [Sample .tre file 1](https://github.com/amnh/HacktheDinos/blob/master/challenges/Trees-To-Data/data/Tree1_TextFile.tre) - output format nested data 
 * [Sample .tre file 2](https://github.com/amnh/HacktheDinos/blob/master/challenges/Trees-To-Data/data/Tree2_TextFile.tre) - output format nested data 
