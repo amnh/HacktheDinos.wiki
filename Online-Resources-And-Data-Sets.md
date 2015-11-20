@@ -22,7 +22,7 @@ This page contains links to many online resources, which could apply to multiple
 
 * [Florissant Paleo Database](http://planning.nps.gov/flfo/default.cfm) - search interface across multiple museums
 * [CollectiveAccess](http://www.collectiveaccess.org/) - free open-source software for managing and publishing museum and archival collections.
-* [MioMap](http://www.ucmp.berkeley.edu/miomap/index.html)
+* [MioMap](http://www.ucmp.berkeley.edu/miomap/index.html) - Miocene Mammal Mapping Project
 * [The Paleontology Portal](http://www.paleoportal.org/)
 * [The Internet Archive - Osborn Monographs](http://www.amnh.org/our-research/paleontology/collections/vertebrate-paleontology-archives/osborn-monographs)
 * [USGS Paleontology Page](http://geology.er.usgs.gov/paleo/)
