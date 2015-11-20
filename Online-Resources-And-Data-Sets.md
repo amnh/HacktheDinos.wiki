@@ -29,7 +29,7 @@ This page contains links to many online resources, which could apply to multiple
 * [Fossils, Rocks, and Time by USGS](http://pubs.usgs.gov/gip/fossils/intro.html)
 * [Paleontological Society Educational Resources](http://paleosoc.org/educators/educational-resources/)
 * [Paleonet](http://www.ucmp.berkeley.edu/Paleonet/)
-* [The Fossil Hunter](http://www.iwaynet.net/~mperona/home.htm)
+* [The Fossil Hunter](https://web.archive.org/web/20000519225036/http://www.iwaynet.net/~mperona/home.htm)
 * [Geological Surveys & Natural Resources Departments, Associations & Societies](http://www.lib.berkeley.edu/EART/surveys.html)
 * [Denver Museum of Natural History](http://www.dmnh.org/index2.htm)
 * [Dinosaur National Monument, Utah](http://www.utah.com/destin/rockym/npdnm.htm)
