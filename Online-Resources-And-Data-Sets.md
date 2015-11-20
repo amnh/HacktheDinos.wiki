@@ -27,7 +27,6 @@ This page contains links to many online resources, which could apply to multiple
 * [The Internet Archive - Osborn Monographs](http://www.amnh.org/our-research/paleontology/collections/vertebrate-paleontology-archives/osborn-monographs)
 * [USGS Paleontology Pages](http://www.usgs.gov/science/science.php?term=861)
 * [Fossils, Rocks, and Time by USGS](http://pubs.usgs.gov/gip/fossils/intro.html)
-* [Paleontology Society](http://www.uic.edu/orgs/paleo/homepage.html)
 * [Society of Vertebrate Paleontology](http://www.vertpaleo.org/)
 * [Paleontological Research Institution](http://www.englib.cornell.edu/pri/pri1.html) 
 * [The Paleontological Association](http://www.ucmp.berkeley.edu/Paleonet/PalAss/)
