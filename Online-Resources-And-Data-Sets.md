@@ -48,5 +48,4 @@ This page contains links to many online resources, which could apply to multiple
 * [The Dinosauricon](http://dinosaur.umbc.edu/index.htm)
 * [National Geographic's Dinorama](http://www.nationalgeographic.com/dinorama/)
 * [From Como Bluff to Cultural Icon: Our Enduring Fascination with Dinosaurs](http://uwadmnweb.uwyo.edu/artmuseum/jurassic.htm)
-* [Discovering Dinosaurs](http://dinosaurs.eb.com/)
 * [Dinosaur Web](http://www.dinosaurweb.com/)
