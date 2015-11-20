@@ -41,14 +41,14 @@ This page contains links to many online resources, which could apply to multiple
 * [Denver Museum of Natural History](http://www.dmnh.org/index2.htm)
 * [Dinosaur National Monument, Utah](http://www.utah.com/destin/rockym/npdnm.htm)
 * [Dinosaur State Park, Rocky Hill, Connecticut](http://www.dinosaurstatepark.org/)
-* http://www.cismall.com/fallsoftheohio/index.html - Falls of the Ohio State Park
-* http://www.fmnh.org/ - Field Museum of Natural History, Chicago
-* http://museum.montana.edu/ - Museum of the Rockies, Bozeman Montana
-* http://www.ucmp.berkeley.edu/index.html - Museum of Paleontology, University of California, Berkeley
-* http://www.nmmnh-abq.mus.nm.us/nmmnh/dinosinnm.html - New Mexico Museum of Natural History and Science
-* http://www.tarpits.org/ - The Page Museum at the La Brea Tar Pits, Los Angeles, Ca
-* http://www.tyrrellmuseum.com/ - Royal Tyrrell Museum
-* http://www.mnh.si.edu/directory.html - National Museum of Natural History - Smithsonian Natural History
+* [Falls of the Ohio State Park](http://www.cismall.com/fallsoftheohio/index.html)
+* [Field Museum of Natural History, Chicago](http://www.fmnh.org/)
+* [Museum of the Rockies, Bozeman, Montana](http://museum.montana.edu/)
+* [Museum of Paleontology, University of California, Berkeley](http://www.ucmp.berkeley.edu/index.html)
+* [New Mexico Museum of Natural History and Science](http://www.nmmnh-abq.mus.nm.us/nmmnh/dinosinnm.html)
+* [The Page Museum at the La Brea Tar Pits, Los Angeles, California](http://www.tarpits.org/)
+* [Royal Tyrrell Museum](http://www.tyrrellmuseum.com/)
+* [National Museum of Natural History - Smithsonian Natural History](http://www.mnh.si.edu/directory.html)
 * [Texas Memorial Museum Vertebrate Paleontology & Radiocarbon Laboratory](http://www.utexas.edu/research/vprl/)
 * [Yale Peabody Museum of Natural History](http://www.peabody.yale.edu/)
 * [The Dinosauria](http://www.ucmp.berkeley.edu/diapsids/dinosaur.html)
