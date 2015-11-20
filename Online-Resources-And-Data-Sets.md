@@ -41,7 +41,6 @@ This page contains links to many online resources, which could apply to multiple
 * [The Page Museum at the La Brea Tar Pits, Los Angeles, California](http://www.tarpits.org/)
 * [Royal Tyrrell Museum](http://www.tyrrellmuseum.com/)
 * [National Museum of Natural History - Smithsonian Natural History](http://www.mnh.si.edu/directory.html)
-* [Texas Memorial Museum Vertebrate Paleontology & Radiocarbon Laboratory](http://www.utexas.edu/research/vprl/)
 * [Yale Peabody Museum of Natural History](http://www.peabody.yale.edu/)
 * [The Dinosauria](http://www.ucmp.berkeley.edu/diapsids/dinosaur.html)
 * [Dinosauria On-Line](https://web.archive.org/web/20111005174858/http://dinosauria.com/sitemap.html)
