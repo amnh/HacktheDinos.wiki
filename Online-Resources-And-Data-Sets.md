@@ -28,7 +28,6 @@ This page contains links to many online resources, which could apply to multiple
 * [USGS Paleontology Pages](http://www.usgs.gov/science/science.php?term=861)
 * [Fossils, Rocks, and Time by USGS](http://pubs.usgs.gov/gip/fossils/intro.html)
 * [Paleontological Society Educational Resources](http://paleosoc.org/educators/educational-resources/)
-* [Society of Vertebrate Paleontology](http://www.vertpaleo.org/)
 * [Paleontological Research Institution](http://www.englib.cornell.edu/pri/pri1.html) 
 * [The Paleontological Association](http://www.ucmp.berkeley.edu/Paleonet/PalAss/)
 * [Paleonet](http://www.ucmp.berkeley.edu/Paleonet/)
