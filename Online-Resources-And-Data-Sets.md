@@ -32,7 +32,7 @@ This page contains links to many online resources, which could apply to multiple
 * [The Fossil Hunter](https://web.archive.org/web/20000519225036/http://www.iwaynet.net/~mperona/home.htm)
 * [Denver Museum of Nature and Science](http://www.dmns.org/)
 * [Dinosaur State Park, Rocky Hill, Connecticut](http://www.dinosaurstatepark.org/)
-* [Field Museum of Natural History, Chicago](http://www.fmnh.org/)
+* [Field Museum of Natural History, Chicago](https://www.fieldmuseum.org/)
 * [Museum of the Rockies, Bozeman, Montana](http://museum.montana.edu/)
 * [Museum of Paleontology, University of California, Berkeley](http://www.ucmp.berkeley.edu/index.html)
 * [New Mexico Museum of Natural History and Science](http://www.nmmnh-abq.mus.nm.us/nmmnh/dinosinnm.html)
