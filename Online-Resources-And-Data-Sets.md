@@ -20,8 +20,6 @@ This page contains links to many online resources, which could apply to multiple
 
 ####Other sites of interest
 
-* [Dinosaur National Monument](http://www.nps.gov/dino/)
-* [John Day Fossil Beds](http://www.nps.gov/joda/index.htm)
 * [Florissant Paleo Database](http://planning.nps.gov/flfo/default.cfm)
 * [CollectiveAccess](http://www.collectiveaccess.org/)
 * [MioMap](http://www.ucmp.berkeley.edu/miomap/index.html)
