@@ -12,8 +12,8 @@ There is a large body of scientific literature that contains taxonomies in the f
 ####Resources
 
 * [Ross Mounce's explanation of tree figures, phylogeny with lots of examples](http://rossmounce.co.uk/2014/05/07/plos-one-phylogeny/)
-* bit.ly/phylofigs (everything non-PLOS ONE)
-* bit.ly/PLOStrees (PLOS ONE only)
+* [(everything non-PLOS ONE)](bit.ly/phylofigs) 
+* [(PLOS ONE only)](bit.ly/PLOStrees)
 * [Github repo of PLOS images 1](https://github.com/rossmounce/P1-phylo-part1)
 * [Github repo of PLOS images 2](https://github.com/rossmounce/P1-phylo-part2)
 * [Github repo of PLOS images 3](https://github.com/rossmounce/P1-phylo-part3)
@@ -23,7 +23,6 @@ There is a large body of scientific literature that contains taxonomies in the f
 * [Sample .tre file 1](https://github.com/amnh/HacktheDinos/blob/master/challenges/Trees-To-Data/data/Tree1_TextFile.tre) - output format nested data 
 * [Sample .tre file 2](https://github.com/amnh/HacktheDinos/blob/master/challenges/Trees-To-Data/data/Tree2_TextFile.tre) - output format nested data 
 * [Onezoom Tree of Life Explorer](http://www.onezoom.org) and its [software](http://www.onezoom.org/software.htm) - Site using tree data 
-
 
 ![](https://github.com/amnh/HacktheDinos/blob/master/challenges/Trees-To-Data/images/tree_image_ref.png)
 ![](https://github.com/amnh/HacktheDinos/blob/master/challenges/Trees-To-Data/images/Tree1.png)
