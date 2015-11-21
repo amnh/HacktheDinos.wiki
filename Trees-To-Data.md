@@ -11,6 +11,13 @@ There is a large body of scientific literature that contains taxonomies in the f
 
 ####Resources
 
+* [Ross Mounce's explanation of tree figures, phylogeny with lots of examples](http://rossmounce.co.uk/2014/05/07/plos-one-phylogeny/)
+* bit.ly/phylofigs (everything non-PLOS ONE)
+* bit.ly/PLOStrees (PLOS ONE only)
+* [Github repo of PLOS images 1](https://github.com/rossmounce/P1-phylo-part1)
+* [Github repo of PLOS images 2](https://github.com/rossmounce/P1-phylo-part2)
+* [Github repo of PLOS images 3](https://github.com/rossmounce/P1-phylo-part3)
+* [Github repo of PLOS images 4](https://github.com/rossmounce/P1-phylo-part4)
 * [Explanation of parenthetical tree notation](http://evolution.genetics.washington.edu/phylip/newicktree.html)
 * [FigTree](http://tree.bio.ed.ac.uk/software/figtree/) - reads parenthetical notation of trees and visualizes it in image form
 * [Sample .tre file 1](https://github.com/amnh/HacktheDinos/blob/master/challenges/Trees-To-Data/data/Tree1_TextFile.tre) - output format nested data 
