@@ -19,7 +19,8 @@ A current research project at the museum is rebuilding the brain structures from
 * CT image stacks of TIFF files _**(Please ask Hack the Dinos organizers for the USB stick containing images)**_
 * .pca files with metadata - need translation of file format / parameters _**(Please ask Hack the Dinos organizers for the USB stick containing .pca files)**_
 * [ImageJ2](https://github.com/imagej/imagej) - used to enhance contrast in grayscale images, could be useful for many aspects of solutions for this challenge
-* myVGL viewer - freely available software to view vg project files
+* [myVGL viewer](https://github.com/amnh/HacktheDinos/tree/master/challenges/Build-A-Brain/data) - freely available software to view vg project files
+* [myVGL docs]()
 * [Video depicting manual process](https://github.com/amnh/HacktheDinos/blob/master/challenges/Build-A-Brain/images/CTdata_segmentation_ChickenAdult.avi.zip) an example of how it is currently done
 * Screen capture below of VG studio showing outline of bone manually created by human - the light blue outlines indicate the skull ROI (region of interest) and the dark blue outline is the endocast ROI.
 
