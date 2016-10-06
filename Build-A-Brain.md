@@ -1,6 +1,6 @@
-###Automate the Comparing of Image Values to Reverse Engineer Dinosaur Brains
+##Use the Museum's Library and Special Collections to Tell the Story/History of the Museum
 
-####Background
+###Background
 
 A current research project at the museum is rebuilding the brain structures from reverse casts of the interiors of fossil skulls. This is done manually by visually checking greyscale values in many hundreds of CT scan TIFF image files. Expensive proprietary software is currently being used to build these 3D models based on the image stacks. Automation of this process could save incredible amounts of time and rapidly advance the state of the research. Is it possible to use machine learning, machine vision, medical imaging advances to address this?
 
