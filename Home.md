@@ -3,6 +3,9 @@
 * [Challenges](https://github.com/amnh/HacktheDinos/wiki/Challenges)
 * [Online Resources And Data Sets](https://github.com/amnh/HacktheDinos/wiki/Online-Resources-And-Data-Sets)
 * [Code of Conduct](https://github.com/amnh/HacktheDinos/blob/master/README.md)
+* [2015 infographic](https://github.com/amnh/HacktheDinos/blob/master/documents/htd_infographic.pdf)
+
+---
 
 _**Make sure you have accepted your Github invitation and are on a team in the [HackTheDinos organization](http://github.com/HackTheDinos)! Your repositories MUST all be created in the Hack the Dinos org.**_
 
