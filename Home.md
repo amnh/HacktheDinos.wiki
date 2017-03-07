@@ -21,7 +21,7 @@ We hope that this challenge wiki will act as a touchstone for other institutions
 
 _**Make sure you have accepted your Github invitation and are on a team in the [HackTheDinos organization](http://github.com/HackTheDinos)! Your repositories MUST all be created in the Hack the Dinos org.**_
 
-[**Sign up for the Slack**](http://hackthedinos.herokuapp.com) and join channels related to your challenge / interests. 
+Sign up for the Slack and join channels related to your challenge / interests. 
 
 The **Hack The Dinos** challenge is a 24 hour solution-building event produced by [AMNH's BridgeUp: STEM](http://www.amnh.org/learn-teach/adults/bridgeup-stem), an educational initiative focused on the intersection of computer science and science with an after-school program for high school girls and underrepresented youth.
 
