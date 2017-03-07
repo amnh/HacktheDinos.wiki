@@ -1,4 +1,4 @@
-##Welcome To The Hack The Dinos Challenge!
+##Welcome To The Hack The Dinos Challenge Wiki!
 
 * [Challenges](https://github.com/amnh/HacktheDinos/wiki/Challenges)
 * [Online Resources And Data Sets](https://github.com/amnh/HacktheDinos/wiki/Online-Resources-And-Data-Sets)
