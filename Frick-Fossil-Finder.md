@@ -1,6 +1,6 @@
-###Crowdsourcing System To Catalog The World Famous Frick Collection
+### Crowdsourcing System To Catalog The World Famous Frick Collection
 
-####Background
+#### Background
 
 Half of the 400,000 specimen fossil mammal collection is the world famous Frick collection of fossil mammals. Portions of the Frick collection are not cataloged as AMNH numbers, but exist as entries in the Frick Shipping Records - a collection of decades old record books that tracked the shipment of 200,000 or so fossils. A large portion of these items have not been entered into the AMNH catalog; as a specimen is requested, a new AMNH catalog number is assigned to the specimen. The shipping records contain a "Frick number" which is a 3 part number in this format:
 
@@ -19,12 +19,12 @@ The fields of data that appear in the horizontal section at the top of the shipp
 * Season at 
 * Description (called Specimen on the page)
 
-####Solutions
+#### Solutions
 
 * Text recognition - has OCR improved?
 * Or a crowdsourcing transcription app
 
-####Resources
+#### Resources
 
 * [Sample Frick shipping record](https://github.com/amnh/HacktheDinos/blob/master/challenges/Frick-Fossil-Finder/images/FrickShippingRecords.pdf)
 * [Protocol for data entry](https://github.com/amnh/HacktheDinos/blob/master/documents/DataEntryProtocol.pdf)
