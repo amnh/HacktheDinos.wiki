@@ -1,6 +1,6 @@
-###A System to Browse and Download CT Scans of Specimens
+### A System to Browse and Download CT Scans of Specimens
 
-####Background
+#### Background
 
 The museum has approximately 10 Terabytes of X-ray CT scans ("cat scans") of fossils. They need an easy and useful application that will allow them to search an archive of images and information about the images.
 
@@ -23,14 +23,14 @@ There are several tasks in this challenge that can be addressed by multiple team
 >     8) Timing value
 >     9) Current
 
-####Solutions
+#### Solutions
 
 * The front end of a Content Management System for maintaining existing scans of data, uploading new scans and documenting existing museum data (including scan metadata)
 * A search interface that better serves the needs of the paleontologists
 * A method for generating preview movies / images to view scans at a glance (script to generate thumbnails?)
 * A back end API that can recall the metadata for images in the archive (parsing .pca files)
 
-####Resources
+#### Resources
 
 * [**Digimorph**](http://digimorph.org/index.phtml) - a National Science Foundation dynamic archive of information on digital morphology and high-resolution X-ray computed tomography of biological specimens at the University of Texas in Austin.
 * [National Museum of Natural History search interface](http://collections.nmnh.si.edu/search/paleo/)
