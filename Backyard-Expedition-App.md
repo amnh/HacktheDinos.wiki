@@ -1,6 +1,6 @@
-###Educational App For Submitting "Backyard Fossils" To The Museum
+### Educational App For Submitting "Backyard Fossils" To The Museum
 
-####Background
+#### Background
 
 The museum often receives many emails and messages from individuals who believe they've found a fossil in their area. Though the odds are low for such a "backyard" find, there's always a real possibility an actual fossil has been found! Currently the only avenue for this service is to contact Carl Mehling via email at cosm@amnh.org.
 
@@ -8,7 +8,7 @@ The goal is to create a system that can teach people about fossil identification
 
 Sample text for users: _"Thanks for submitting your specimen! We'd be happy to have a look at your find. Please take very sharp photos (no more than 5 photos that are no larger than 500k each) that show scale (place a ruler or coin beside the specimen in the photo). Please note that we do not perform appraisals on specimens and cannot tell you the value of a fossil."_
 
-####Solutions
+#### Solutions
 
 * Build a mobile app that allows an individual to take a photo, geotag it, describe what they found and how they found it, easily enter other relevant data, and submit to the museum. (Don't forget to tell users to include a ruler for scale)
 * Build a web app system that allows the museum to examine, curate, and feature submissions via a web page ("Backyard Find Of The Week"?) and add some text to explain why it is or isn't a fossil.
@@ -16,7 +16,7 @@ Sample text for users: _"Thanks for submitting your specimen! We'd be happy to h
 * Image recognition to compare actual fossils to non-fossils?
 * Use other factors to weight the possibility of an actual fossil: latitude / longitude (certain areas are more likely to have fossils), et cetera
 
-####Resources
+#### Resources
 
 * [Existing Fossil Submission Page](http://www.amnh.org/our-research/paleontology/about-the-division/more/fossil-identification): Contains content, images
 * [Images from submissions](https://github.com/amnh/HacktheDinos/tree/master/challenges/Backyard-Expedition-App/images) - image file names correspond to ID field in data files and identify fossil status in photo (Yes, No, Maybe). For example, a file containing 2 images where one is a fossil and one may be a fossil: **1a_Y.jpg**, **1b_M.jpg**
