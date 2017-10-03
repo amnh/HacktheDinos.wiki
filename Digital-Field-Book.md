@@ -1,6 +1,6 @@
-###Create A Mobile App To Aid Paleontologists In Documenting Expeditions
+### Create A Mobile App To Aid Paleontologists In Documenting Expeditions
 
-####Background
+#### Background
 
 Connected mobile computing devices and rapid app development have revolutionized many industries with user friendly touchscreen interfaces, a myriad of sensors and peripherals, and awesome computing power in small packages. It's time to make tablets and smartphones a regular fixture in the toolkit of paleontologists and bring "field notes" for scientific expeditions into the 21st century!
 
@@ -19,11 +19,11 @@ Some features paleontologists are looking for (not necessarily all version 1.0 r
 * Integration with FileMaker
 * Export maps with all specimens collected. Alternatively a video feature showing collection through time.
 
-####Solutions
+#### Solutions
 
 * Build a responsive web app or native app for tablet/smartphones that meets the requirements described above
 
-####Resources
+#### Resources
 
 * [Gaia GPS](https://www.gaiagps.com/apps/ios/) - potential reference app with offline maps, ability to take photos
 * Photo / scan of actual handwritten field book
