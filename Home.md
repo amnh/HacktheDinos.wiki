@@ -1,4 +1,4 @@
-##Welcome To The Hack The Dinos Challenge Wiki!
+## Welcome To The Hack The Dinos Challenge Wiki!
 
 * [Challenges](https://github.com/amnh/HacktheDinos/wiki/Challenges)
 * [Hackathon Project Repositories](https://github.com/HackTheDinos)
@@ -19,7 +19,7 @@ _**The participants of Hack The Dinos working tirelessly on their projects**_
 We hope that this challenge wiki will act as a touchstone for other institutions and serve as a guiding vision for the future of paleontology and of museums. Within this wiki's pages you will find descriptions of challenges the Division of Paleontology faces, as well as links to the open source solutions that were created by participants. Just check out each of the challenges for more detail!
 
 ---
-####(Original Event Text)
+#### (Original Event Text)
 
 _**Make sure you have accepted your Github invitation and are on a team in the [HackTheDinos organization](http://github.com/HackTheDinos)! Your repositories MUST all be created in the Hack the Dinos org.**_
 
