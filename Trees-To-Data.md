@@ -1,15 +1,15 @@
-###Convert PDFs of Evolutionary Trees into Data
+### Convert PDFs of Evolutionary Trees into Data
 
-####Background
+#### Background
 
 There is a large body of scientific literature that contains taxonomies in the form of tree structures. The paleontologists need the images of the trees contained in the PDFs converted into nested data.
 
-####Solutions
+#### Solutions
 
 * Machine vision, character recognition, turn a tree into a data structure
 * Create a crowdsourcing system to allow people to easily transcribe nested tree structures into the formats below
 
-####Resources
+#### Resources
 
 * [Ross Mounce's explanation of tree figures, phylogeny with lots of examples](http://rossmounce.co.uk/2014/05/07/plos-one-phylogeny/)
 * [(everything non-PLOS ONE)](bit.ly/phylofigs) 
