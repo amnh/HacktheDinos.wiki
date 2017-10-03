@@ -1,16 +1,16 @@
 This page contains links to many online resources, which could apply to multiple challenges.
 
-###Data Sets
+### Data Sets
 * [AMNH Hidden Collections Expedition Data](http://images.library.amnh.org/hiddencollections/resources/)
 * [Online Paleontological Expedition Field Notebooks](http://research.amnh.org/paleontology/notebooks/)
 
-###Science Notes
+### Science Notes
 * To be added as necessary
 
-###Tools
+### Tools
 * [Association of Applied Paleontological Sciences photo scale](http://www.aaps.net/images/aaps-photoscale-lg.jpg)
 
-###Web Sites
+### Web Sites
 
 * [Paleontology Portal Collections Management](http://collections.paleo.amnh.org/): This site is a resource on collection management for fossil collections. Contains tons of information and links relevant to specimens.
 * [Paleontology Data and Data Management](http://collections.paleo.amnh.org/21/data-and-data-management)
@@ -18,7 +18,7 @@ This page contains links to many online resources, which could apply to multiple
 * [Paleocat](http://research.amnh.org/paleontology/search.php)
 * [The Fossil Forum](http://www.thefossilforum.com/)
 
-####Other sites of interest
+#### Other sites of interest
 
 * [Florissant Paleo Database](http://planning.nps.gov/flfo/default.cfm) - search interface across multiple museums
 * [CollectiveAccess](http://www.collectiveaccess.org/) - free open-source software for managing and publishing museum and archival collections.
