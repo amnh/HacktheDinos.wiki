@@ -15,9 +15,9 @@
 
 ### [Museum Stakeholders](https://github.com/amnh/HacktheDinos/wiki/Museum-Stakeholders)
 
-* [**Mark Norrell**](https://github.com/amnh/HackTheSolarSystem/wiki/Denton-Ebel)
-* [**Aki Watanabe**](https://github.com/amnh/HackTheSolarSystem/wiki/David-Lindo)
+* [**Mark Norrell**](https://github.com/amnh/HacktheDinos/wiki/Denton-Ebel)
+* [**Aki Watanabe**](https://github.com/amnh/HacktheDinos/wiki/David-Lindo)
 
 ### [Home](https://github.com/amnh/HacktheDinos/wiki)
 
-![](https://github.com/amnh/HackTheSolarSystem/blob/master/images/spacerock_wiki.png)
+![](https://github.com/amnh/HacktheDinos/blob/master/images/dino.png)
