@@ -15,8 +15,8 @@
 
 ### [Museum Stakeholders](https://github.com/amnh/HacktheDinos/wiki/Museum-Stakeholders)
 
-* [**Mark Norrell**](https://github.com/amnh/HacktheDinos/wiki/Denton-Ebel)
-* [**Aki Watanabe**](https://github.com/amnh/HacktheDinos/wiki/David-Lindo)
+* [**Mark Norell**](https://github.com/amnh/HacktheDinos/wiki/Mark-Norell)
+* [**Aki Watanabe**](https://github.com/amnh/HacktheDinos/wiki/Aki-Watanabe)
 
 ### [Home](https://github.com/amnh/HacktheDinos/wiki)
 
