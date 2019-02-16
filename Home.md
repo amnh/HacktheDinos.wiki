@@ -1,9 +1,7 @@
 ## Welcome To The Hack The Dinos Challenge Wiki!
 
-* [Challenges](https://github.com/amnh/HacktheDinos/wiki/Challenges)
 * [Hackathon Project Repositories](https://github.com/HackTheDinos)
 * [Video demonstrations of Hack The Dinos projects](https://www.youtube.com/watch?v=4nyLANroOkE&list=PLCLLEQBZ5YrRDsywiNw3pBrQH53va7azN)
-* [Online Resources And Data Sets](https://github.com/amnh/HacktheDinos/wiki/Online-Resources-And-Data-Sets)
 * [Code of Conduct](https://github.com/amnh/HacktheDinos/blob/master/README.md)
 * [2015 infographic](https://github.com/amnh/HacktheDinos/blob/master/documents/htd_infographic.pdf)
 
